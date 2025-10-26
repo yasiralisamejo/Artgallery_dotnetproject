@@ -1,0 +1,132 @@
+﻿@{
+    ViewBag.Title = "Admin Dashboard";
+    @model DashboardViewModel
+
+    
+
+
+
+    Layout = "~/Views/Shared/_LayoutAdmin.cshtml";
+}
+ 
+
+<div class="p-6 bg-gray-100 min-h-screen">
+    <h1 class="text-3xl font-bold mb-6 text-blue-800">Admin Dashboard</h1>
+
+    <!-- Original Admin Links Grid -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+
+        
+        <!-- Add Artwork -->
+        <a href="/Admin/AddArtwork" class="bg-white p-6 rounded-lg shadow hover:shadow-lg hover:bg-blue-50 transition duration-300">
+            <h2 class="text-xl font-semibold text-gray-800 mb-2">Add Artwork</h2>
+            <p class="text-sm text-gray-600">Manually add new paintings or sculptures.</p>
+        </a>
+
+        
+
+        <!-- Payments -->
+        <a href="/Admin/ManagePayments" class="bg-white p-6 rounded-lg shadow hover:shadow-lg hover:bg-blue-50 transition duration-300">
+            <h2 class="text-xl font-semibold text-gray-800 mb-2">Manage Payments</h2>
+            <p class="text-sm text-gray-600">Verify and track financial transactions.</p>
+        </a>
+
+       
+        <a href="/Admin/ContactMessages"
+           class="relative bg-white p-6 rounded-lg shadow hover:shadow-lg hover:bg-blue-50 transition duration-300">
+            <h2 class="text-xl font-semibold text-gray-800 mb-2">Messages</h2>
+            <p class="text-sm text-gray-600">User contact messages.</p>
+
+            <!-- Notification Badge -->
+            @if (ViewBag.MessageCount > 0)
+            {
+                <div class="absolute top-2 right-2 bg-red-600 text-white text-xs font-bold px-2 py-1 rounded-full">
+                    @ViewBag.MessageCount
+                </div>
+            }
+        </a>
+
+
+        
+        <!-- Logout -->
+        <a href="/Admin/Logout" class="bg-white p-6 rounded-lg shadow hover:shadow-lg hover:bg-red-50 transition duration-300">
+            <h2 class="text-xl font-semibold text-red-700 mb-2">Logout</h2>
+            <p class="text-sm text-gray-600">Logout from the admin panel securely.</p>
+        </a>
+
+    </div>
+
+    <!-- Top Stats Cards -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 mb-12">
+
+        <div class="bg-white shadow rounded-lg p-4 text-center">
+            <p class="text-sm text-gray-500">Total Users</p>
+            <h2 class="text-2xl font-bold text-indigo-600">125</h2>
+        </div>
+
+        <div class="bg-white shadow rounded-lg p-4 text-center">
+            <p class="text-sm text-gray-500">Total Artworks</p>
+            <h2 class="text-2xl font-bold text-indigo-600">342</h2>
+        </div>
+
+        <div class="bg-white shadow rounded-lg p-4 text-center">
+            <p class="text-sm text-gray-500">Pending Approvals</p>
+            <h2 class="text-2xl font-bold text-yellow-500">18</h2>
+        </div>
+
+        <div class="bg-white shadow rounded-lg p-4 text-center">
+            <p class="text-sm text-gray-500">Total Sales</p>
+            <h2 class="text-2xl font-bold text-green-600">PKR 1,250,000</h2>
+        </div>
+
+        <div class="bg-white shadow rounded-lg p-4 text-center">
+            <p class="text-sm text-gray-500">New Requests</p>
+            <h2 class="text-2xl font-bold text-red-500">7</h2>
+        </div>
+
+    </div>
+    <!-- Add this card in the Top Stats Cards grid -->
+    <div class="bg-white shadow rounded-lg p-4 text-center relative">
+        <p class="text-sm text-gray-500">Messages</p>
+        <h2 class="text-2xl font-bold text-indigo-600">
+            @ViewBag.MessageCount
+        </h2>
+        <a href="/Admin/ContactMessages"
+           class="absolute inset-0"
+           aria-label="View contact messages"></a>
+    </div>
+
+    <!-- Recent Activity Log -->
+    <div class="bg-white shadow rounded-lg p-6">
+        <h2 class="text-xl font-semibold text-gray-800 mb-4">Recent Activities</h2>
+
+        <div class="overflow-x-auto">
+            <table class="min-w-full divide-y divide-gray-200">
+                <thead class="bg-gray-100">
+                    <tr>
+                        <th class="px-4 py-2 text-left text-sm font-medium text-gray-600">Date</th>
+                        <th class="px-4 py-2 text-left text-sm font-medium text-gray-600">Action</th>
+                        <th class="px-4 py-2 text-left text-sm font-medium text-gray-600">By</th>
+                    </tr>
+                </thead>
+                <tbody class="divide-y divide-gray-200 text-sm text-gray-700">
+                    <tr>
+                        <td class="px-4 py-2">Today</td>
+                        <td class="px-4 py-2">New Artwork Uploaded</td>
+                        <td class="px-4 py-2">Artist A</td>
+                    </tr>
+                    <tr>
+                        <td class="px-4 py-2">Today</td>
+                        <td class="px-4 py-2">Payment Confirmed</td>
+                        <td class="px-4 py-2">User B</td>
+                    </tr>
+                    <tr>
+                        <td class="px-4 py-2">Yesterday</td>
+                        <td class="px-4 py-2">User Registered</td>
+                        <td class="px-4 py-2">User C</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,31 @@
+﻿@model List<ArtGalleryManagementSystem.Models.ContactMessage>
+
+<h2>Contact Messages</h2>
+<h2 class="text-2xl font-bold text-indigo-600">
+    @ViewBag.MessageCount
+</h2>
+
+<table class="min-w-full border-collapse border border-gray-300">
+    <thead>
+        <tr class="bg-gray-100">
+            <th class="border border-gray-300 px-4 py-2">Name</th>
+            <th class="border border-gray-300 px-4 py-2">Email</th>
+            <th class="border border-gray-300 px-4 py-2">Subject</th>
+            <th class="border border-gray-300 px-4 py-2">Message</th>
+            <th class="border border-gray-300 px-4 py-2">Submitted At</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var msg in Model)
+        {
+            <tr>
+                <td class="border border-gray-300 px-4 py-2">@msg.Name</td>
+                <td class="border border-gray-300 px-4 py-2">@msg.Email</td>
+                <td class="border border-gray-300 px-4 py-2">@msg.Subject</td>
+                <td class="border border-gray-300 px-4 py-2">@msg.Message</td>
+                <td class="border border-gray-300 px-4 py-2">@msg.SubmittedAt.ToString("g")</td>
+
+            </tr>
+        }
+    </tbody>
+</table>

@@ -1,0 +1,77 @@
+﻿@model List<ArtGalleryManagementSystem.Models.Artwork>
+@{
+    ViewData["Title"] = "Curated Collection";
+}
+
+<!-- Alpine.js for image slider -->
+<script src="https://unpkg.com/alpinejs" defer></script>
+
+<!-- 🔹 Hero Section for Curated Collection -->
+<section class="relative w-full h-[50vh] overflow-hidden">
+    <img src="~/images/CuratedCollection.jpg"
+         alt="Curated Collection Banner"
+         class="absolute inset-0 w-full h-full object-cover object-center z-0" />
+
+    <div class="absolute inset-0 bg-black/60 z-10"></div>
+
+    <div class="relative z-20 flex flex-col justify-center items-center h-full text-center px-4 pt-10 pb-12">
+        <h1 class="text-4xl md:text-5xl font-bold text-white mb-3 drop-shadow-xl tracking-wide">
+            🧩 Curated Collection
+        </h1>
+        <p class="text-lg md:text-xl text-gray-200 font-light drop-shadow">
+            Handpicked Works for the True Collector
+        </p>
+    </div>
+</section>
+
+<!-- 🔹 Artwork Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 p-6">
+    @foreach (var artwork in Model)
+    {
+        <div x-data="{ current: 1 }" class="relative bg-white shadow-md rounded-xl overflow-hidden transition duration-300 border">
+
+            <!-- Image Slider -->
+            <div class="relative h-64">
+                <img :src="current === 1 ? '@artwork.ImageUrl_1' : (current === 2 ? '@artwork.ImageUrl_2' : '@artwork.ImageUrl_3')"
+                     alt="@artwork.Title"
+                     class="w-full h-full object-cover transition duration-300 ease-in-out" />
+
+                <!-- Left Arrow -->
+                <button type="button"
+                        class="absolute top-1/2 left-2 transform -translate-y-1/2 bg-black/50 text-white px-2 py-1 rounded-full hover:bg-black"
+                        @@click="current = current === 1 ? 3 : current - 1">
+                    &#8592;
+                </button>
+
+                <!-- Right Arrow -->
+                <button type="button"
+                        class="absolute top-1/2 right-2 transform -translate-y-1/2 bg-black/50 text-white px-2 py-1 rounded-full hover:bg-black"
+                        @@click="current = current === 3 ? 1 : current + 1">
+                    &#8594;
+                </button>
+            </div>
+
+            <!-- Info + Cart -->
+            <div class="px-4 py-5 bg-gray-50 flex flex-col gap-3">
+                <div class="text-left space-y-1">
+                    <h2 class="text-lg font-bold text-gray-800 truncate">@artwork.Title</h2>
+                    <p class="text-sm text-gray-500">By <span class="italic">@artwork.ArtistName</span></p>
+                    <p class="text-md text-green-600 font-bold">PKR @artwork.Price.ToString("N0")</p>
+                </div>
+
+                <form asp-controller="Cart" asp-action="AddToCart" method="post" class="mt-2">
+                    <input type="hidden" name="artworkId" value="@artwork.Id" />
+                    <button type="submit"
+                            class="w-full flex justify-center items-center gap-2 bg-indigo-600 text-white py-2 rounded-md hover:bg-indigo-700 transition">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none"
+                             viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                  d="M3 3h2l.4 2M7 13h10l1 5H6L5 8h16" />
+                        </svg>
+                        <span class="text-sm font-medium">Add to Cart</span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    }
+</div>

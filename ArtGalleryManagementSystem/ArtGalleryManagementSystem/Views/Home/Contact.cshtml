@@ -1,0 +1,248 @@
+﻿@{
+    ViewBag.Title = "Contact Us";
+}
+ 
+@if (TempData["Success"] != null)
+{
+    <div class="bg-green-100 text-green-700 p-4 rounded mb-6">
+        @TempData["Success"]
+    </div>
+}
+
+<!-- 🔵 Art Advisory Banner Section -->
+<section class="relative w-full min-h-screen bg-cover bg-center text-white px-6 flex items-center justify-center"
+         style="background-image: url('/images/why-saatchi.jpeg');">
+
+    <!-- 🔵 Dark overlay -->
+    <div class="absolute inset-0 bg-black bg-opacity-60"></div>
+
+    <!-- 🔵 Centered Text Content -->
+    <div class="relative z-10 text-center max-w-2xl mx-auto">
+        <h2 class="text-3xl md:text-4xl font-bold mb-4">Complimentary Art Advisory</h2>
+        <p class="text-lg md:text-xl mb-6">
+            Speak with a curator to find one-of-a-kind artworks specially chosen for you.
+        </p>
+
+        <!-- Scroll to #contact section below -->
+        <a href="#contact"
+           class="inline-block bg-white text-indigo-700 font-semibold px-6 py-2 rounded-lg hover:bg-indigo-100 transition">
+            Contact Us
+        </a>
+    </div>
+</section>
+
+
+
+<!-- 🟣 Advisory Intro -->
+<section class="bg-white py-16 px-6">
+    <div class="max-w-4xl mx-auto text-center mb-12">
+        <p class="text-lg md:text-xl text-gray-700 font-medium">
+            Our free and flexible art advisory service connects you with an expert curator to help find art that meets your needs in a smooth and hassle-free process.
+        </p>
+    </div>
+
+    <!-- 🟣 Image + Benefits Section -->
+    <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+        <!-- 📷 Left Side Image -->
+        <div>
+            <img src="~/images/anna-kalachyan-1.png" alt="Art Advisor" class="rounded-xl shadow-lg w-full object-cover max-h-[500px]" />
+        </div>
+
+        <!-- ✅ Right Side Text -->
+        <div class="space-y-6">
+            <h2 class="text-2xl font-bold text-gray-800 mb-4">Services & Benefits</h2>
+
+            <div>
+                <h3 class="text-lg font-semibold text-indigo-700">Unlimited, Personalized Art Recommendations</h3>
+                <p class="text-gray-600">
+                    Your art advisor will select works tailored to your needs with no limitations.
+                </p>
+            </div>
+
+            <div>
+                 <h3 class="text-lg font-semibold text-indigo-700">Manage Artist Communications</h3>
+                <p class="text-gray-600">
+                    Your advisor handles all artist communications, ensuring fair agreements and positive relations.
+                </p>
+            </div>
+
+            <div>
+                <h3 class="text-lg font-semibold text-indigo-700">Exceptional Customer Service</h3>
+                <p class="text-gray-600">
+                    Enjoy hands-on customer service from your curator and dedicated operations representative.
+                </p>
+            </div>
+
+            <div>
+                <h3 class="text-lg font-semibold text-indigo-700">Hassle-Free Shipping</h3>
+                <p class="text-gray-600">
+                    All shipments are insured for hassle-free shipping, with safe delivery and smooth communication.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="bg-gray-50 py-16 px-6">
+    <div class="max-w-4xl mx-auto text-center mb-12">
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Meet Our Advisory Team</h2>
+    </div>
+
+    <div class="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+        <!-- Card 1 -->
+        <div class="bg-white p-6 rounded-2xl shadow-lg flex flex-col items-center text-center">
+            <img src="/images/erin-remington.jpg" alt="Erin Remington" class="w-32 h-32 rounded-full border-4 border-indigo-600 mb-4 object-cover" />
+            <h3 class="text-xl font-semibold text-gray-900">Erin Remington</h3>
+            <p class="text-indigo-600 font-medium mb-4">Curatorial Director</p>
+            <a href="#" class="text-indigo-700 font-semibold hover:underline">See Curator's Favorites</a>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="bg-white p-6 rounded-2xl shadow-lg flex flex-col items-center text-center">
+            <img src="/images/india-balyejusa.jpg" alt="India Balyejusa" class="w-32 h-32 rounded-full border-4 border-indigo-600 mb-4 object-cover" />
+            <h3 class="text-xl font-semibold text-gray-900">India Balyejusa</h3>
+            <p class="text-indigo-600 font-medium mb-4">Senior Curator</p>
+            <a href="#" class="text-indigo-700 font-semibold hover:underline">See Curator's Favorites</a>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="bg-white p-6 rounded-2xl shadow-lg flex flex-col items-center text-center">
+            <img src="/images/will-hardy.jpg" alt="Will Hardy" class="w-32 h-32 rounded-full border-4 border-indigo-600 mb-4 object-cover" />
+            <h3 class="text-xl font-semibold text-gray-900">Will Hardy</h3>
+            <p class="text-indigo-600 font-medium mb-4">Assistant Curator</p>
+            <a href="#" class="text-indigo-700 font-semibold hover:underline">See Curator's Favorites</a>
+        </div>
+    </div>
+</section>
+
+<!-- 🟣 Why People Choose Art Advisory -->
+<section class="bg-gray-100 py-16 px-6">
+    <div class="max-w-4xl mx-auto text-center mb-12">
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">
+            Why People Choose Art Advisory
+        </h2>
+    </div>
+
+    <div class="max-w-5xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 text-center">
+        <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+            <h3 class="text-lg font-semibold text-indigo-700">Complimentary</h3>
+        </div>
+
+        <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+            <h3 class="text-lg font-semibold text-indigo-700">Unparalleled Selection of Original, Emerging Art</h3>
+        </div>
+
+        <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+            <h3 class="text-lg font-semibold text-indigo-700">Personalized Artwork Recommendations</h3>
+        </div>
+
+        <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+            <h3 class="text-lg font-semibold text-indigo-700">Additional Artwork Information</h3>
+        </div>
+
+        <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+            <h3 class="text-lg font-semibold text-indigo-700">Customer Service Assistance</h3>
+        </div>
+
+        <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+            <h3 class="text-lg font-semibold text-indigo-700">Custom Sizes or Commissions</h3>
+        </div>
+    </div>
+</section>
+
+
+
+<div class="max-w-6xl mx-auto px-6 py-12">
+    
+    <div class="grid md:grid-cols-2 gap-8">
+        <!-- Contact Info -->
+        <div class="space-y-6 text-gray-700">
+            <div>
+                <h2 class="text-xl font-semibold text-gray-800">Our Address</h2>
+                <p class="text-gray-600">Online Art Gallery,<br>123 Creative Lane,<br>Lahore, Pakistan</p>
+            </div>
+            <div>
+                <h2 class="text-xl font-semibold text-gray-800">Email</h2>
+                <p class="text-gray-600">support@onlineartgallery.com</p>
+            </div>
+            <div>
+                <h2 class="text-xl font-semibold text-gray-800">Phone</h2>
+                <p class="text-gray-600">+92 300 1234567</p>
+            </div>
+            <!-- Social Icons -->
+            <div>
+                <h2 class="text-xl font-semibold text-gray-800">Follow Us</h2>
+                <div class="flex space-x-4 mt-3">
+                    <a href="#" class="flex items-center space-x-2 text-blue-600 hover:text-blue-800 transition">
+                        <i class="fab fa-facebook-square text-2xl"></i>
+                        <span>Facebook</span>
+                    </a>
+                    <a href="#" class="flex items-center space-x-2 text-pink-500 hover:text-pink-700 transition">
+                        <i class="fab fa-instagram text-2xl"></i>
+                        <span>Instagram</span>
+                    </a>
+                    <a href="#" class="flex items-center space-x-2 text-sky-500 hover:text-sky-700 transition">
+                        <i class="fab fa-twitter text-2xl"></i>
+                        <span>Twitter</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3D Animated Contact Form -->
+        <div class="bg-white p-8 rounded-2xl shadow-xl transform transition-transform duration-500 hover:scale-[1.02] hover:shadow-2xl">
+            <form method="post" asp-controller="Home" asp-action="Contact">
+
+                <div>
+                    <label class="block text-gray-700 font-semibold mb-1">Name</label>
+                    <input type="text" name="name"
+                           class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-400 transition"
+                           required />
+                </div>
+
+                <div>
+                    <label class="block text-gray-700 font-semibold mb-1">Email</label>
+                    <input type="email" name="email"
+                           class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-400 transition"
+                           required />
+                </div>
+
+                <div>
+                    <label class="block text-gray-700 font-semibold mb-1">Subject</label>
+                    <input type="text" name="subject"
+                           class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-400 transition" />
+                </div>
+
+                <div>
+                    <label class="block text-gray-700 font-semibold mb-1">Message</label>
+                    <textarea name="message" rows="5"
+                              class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-400 transition"
+                              required></textarea>
+                </div>
+
+                <button type="submit"
+                        class="bg-indigo-600 text-white px-6 py-2 rounded-lg font-semibold hover:bg-indigo-700 shadow transition">
+                    Send Message
+                </button>
+            </form>
+        </div>
+    </div>
+</div>
+<div class="h-20 w-full"></div>
+
+<!-- 🔝 Scroll to Top Button -->
+<div x-data="{ show: false }"
+     x-init="window.addEventListener('scroll', () => { show = window.scrollY > 300 })"
+     x-show="show"
+     x-cloak
+     class="fixed bottom-6 right-6 z-40">
+
+    <button @@click="window.scrollTo({ top: 0, behavior: 'smooth' })"
+            class="fixed bottom-16 right-6 z-40 bg-indigo-600 text-white p-3 rounded-full shadow-lg hover:bg-indigo-700 transition duration-300">
+        ↑
+    </button>
+</div>
+
+<!-- Alpine.js CDN (include only if not in _Layout.cshtml already) -->
+<script src="https://unpkg.com/alpinejs" defer></script>

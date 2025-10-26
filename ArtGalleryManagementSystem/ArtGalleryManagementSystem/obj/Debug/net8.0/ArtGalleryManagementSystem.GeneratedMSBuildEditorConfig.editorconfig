@@ -1,0 +1,235 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = ArtGalleryManagementSystem
+build_property.RootNamespace = ArtGalleryManagementSystem
+build_property.ProjectDir = C:\Users\DELL\source\repos\ArtGalleryManagementSystem\ArtGalleryManagementSystem\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\DELL\source\repos\ArtGalleryManagementSystem\ArtGalleryManagementSystem
+build_property._RazorSourceGeneratorDebug = 
+
+[C:/Users/DELL/source/repos/ArtGalleryManagementSystem/ArtGalleryManagementSystem/Views/Account/EditProfile.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxFZGl0UHJvZmlsZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/DELL/source/repos/ArtGalleryManagementSystem/ArtGalleryManagementSystem/Views/Account/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxMb2dpbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/DELL/source/repos/ArtGalleryManagementSystem/ArtGalleryManagementSystem/Views/Account/Profile.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxQcm9maWxlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/DELL/source/repos/ArtGalleryManagementSystem/ArtGalleryManagementSystem/Views/Account/Register.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxSZWdpc3Rlci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/DELL/source/repos/ArtGalleryManagementSystem/ArtGalleryManagementSystem/Views/Admin/AccessDenied.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cQWNjZXNzRGVuaWVkLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/DELL/source/repos/ArtGalleryManagementSystem/ArtGalleryManagementSystem/Views/Admin/AddArtWorcForm.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cQWRkQXJ0V29yY0Zvcm0uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/DELL/source/repos/ArtGalleryManagementSystem/ArtGalleryManagementSystem/Views/Admin/AddArtwork.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cQWRkQXJ0d29yay5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/DELL/source/repos/ArtGalleryManagementSystem/ArtGalleryManagementSystem/Views/Admin/ContactMessages.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cQ29udGFjdE1lc3NhZ2VzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/DELL/source/repos/ArtGalleryManagementSystem/ArtGalleryManagementSystem/Views/Admin/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/DELL/source/repos/ArtGalleryManagementSystem/ArtGalleryManagementSystem/Views/Admin/Index1.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cSW5kZXgxLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/DELL/source/repos/ArtGalleryManagementSystem/ArtGalleryManagementSystem/Views/Admin/ManagePayments.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cTWFuYWdlUGF5bWVudHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/DELL/source/repos/ArtGalleryManagementSystem/ArtGalleryManagementSystem/Views/Admin/Notifications.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cTm90aWZpY2F0aW9ucy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/DELL/source/repos/ArtGalleryManagementSystem/ArtGalleryManagementSystem/Views/Admin/SelectCategory.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cU2VsZWN0Q2F0ZWdvcnkuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/DELL/source/repos/ArtGalleryManagementSystem/ArtGalleryManagementSystem/Views/Admin/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/DELL/source/repos/ArtGalleryManagementSystem/ArtGalleryManagementSystem/Views/AllArtWorks/AbstractArts.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWxsQXJ0V29ya3NcQWJzdHJhY3RBcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/DELL/source/repos/ArtGalleryManagementSystem/ArtGalleryManagementSystem/Views/AllArtWorks/AcrylicPainting.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWxsQXJ0V29ya3NcQWNyeWxpY1BhaW50aW5nLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/DELL/source/repos/ArtGalleryManagementSystem/ArtGalleryManagementSystem/Views/AllArtWorks/Calligraphy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWxsQXJ0V29ya3NcQ2FsbGlncmFwaHkuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/DELL/source/repos/ArtGalleryManagementSystem/ArtGalleryManagementSystem/Views/AllArtWorks/CapturedArt.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWxsQXJ0V29ya3NcQ2FwdHVyZWRBcnQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/DELL/source/repos/ArtGalleryManagementSystem/ArtGalleryManagementSystem/Views/AllArtWorks/CuratedCollectio.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWxsQXJ0V29ya3NcQ3VyYXRlZENvbGxlY3Rpby5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/DELL/source/repos/ArtGalleryManagementSystem/ArtGalleryManagementSystem/Views/AllArtWorks/CuratedCollection.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWxsQXJ0V29ya3NcQ3VyYXRlZENvbGxlY3Rpb24uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/DELL/source/repos/ArtGalleryManagementSystem/ArtGalleryManagementSystem/Views/AllArtWorks/DrawingAnimals.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWxsQXJ0V29ya3NcRHJhd2luZ0FuaW1hbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/DELL/source/repos/ArtGalleryManagementSystem/ArtGalleryManagementSystem/Views/AllArtWorks/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWxsQXJ0V29ya3NcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/DELL/source/repos/ArtGalleryManagementSystem/ArtGalleryManagementSystem/Views/AllArtWorks/Landscapes.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWxsQXJ0V29ya3NcTGFuZHNjYXBlcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/DELL/source/repos/ArtGalleryManagementSystem/ArtGalleryManagementSystem/Views/AllArtWorks/LargeWork.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWxsQXJ0V29ya3NcTGFyZ2VXb3JrLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/DELL/source/repos/ArtGalleryManagementSystem/ArtGalleryManagementSystem/Views/AllArtWorks/ModernArt.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWxsQXJ0V29ya3NcTW9kZXJuQXJ0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/DELL/source/repos/ArtGalleryManagementSystem/ArtGalleryManagementSystem/Views/AllArtWorks/OilPaintings.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWxsQXJ0V29ya3NcT2lsUGFpbnRpbmdzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/DELL/source/repos/ArtGalleryManagementSystem/ArtGalleryManagementSystem/Views/AllArtWorks/Painting.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWxsQXJ0V29ya3NcUGFpbnRpbmcuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/DELL/source/repos/ArtGalleryManagementSystem/ArtGalleryManagementSystem/Views/AllArtWorks/Photography.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWxsQXJ0V29ya3NcUGhvdG9ncmFwaHkuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/DELL/source/repos/ArtGalleryManagementSystem/ArtGalleryManagementSystem/Views/AllArtWorks/Prints.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWxsQXJ0V29ya3NcUHJpbnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/DELL/source/repos/ArtGalleryManagementSystem/ArtGalleryManagementSystem/Views/AllArtWorks/sculpture.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWxsQXJ0V29ya3Ncc2N1bHB0dXJlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/DELL/source/repos/ArtGalleryManagementSystem/ArtGalleryManagementSystem/Views/AllArtWorks/Summer.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWxsQXJ0V29ya3NcU3VtbWVyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/DELL/source/repos/ArtGalleryManagementSystem/ArtGalleryManagementSystem/Views/Cart/Checkout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2FydFxDaGVja291dC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/DELL/source/repos/ArtGalleryManagementSystem/ArtGalleryManagementSystem/Views/Cart/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2FydFxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/DELL/source/repos/ArtGalleryManagementSystem/ArtGalleryManagementSystem/Views/Cart/OrderSuccess.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2FydFxPcmRlclN1Y2Nlc3MuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/DELL/source/repos/ArtGalleryManagementSystem/ArtGalleryManagementSystem/Views/Customer/CustomerDashboard.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3VzdG9tZXJcQ3VzdG9tZXJEYXNoYm9hcmQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/DELL/source/repos/ArtGalleryManagementSystem/ArtGalleryManagementSystem/Views/Customer/Gallery.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3VzdG9tZXJcR2FsbGVyeS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/DELL/source/repos/ArtGalleryManagementSystem/ArtGalleryManagementSystem/Views/Customer/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3VzdG9tZXJcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/DELL/source/repos/ArtGalleryManagementSystem/ArtGalleryManagementSystem/Views/Customer/Profile.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3VzdG9tZXJcUHJvZmlsZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/DELL/source/repos/ArtGalleryManagementSystem/ArtGalleryManagementSystem/Views/Home/AboutUs.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxBYm91dFVzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/DELL/source/repos/ArtGalleryManagementSystem/ArtGalleryManagementSystem/Views/Home/Contact.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxDb250YWN0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/DELL/source/repos/ArtGalleryManagementSystem/ArtGalleryManagementSystem/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/DELL/source/repos/ArtGalleryManagementSystem/ArtGalleryManagementSystem/Views/Home/learnMore.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxsZWFybk1vcmUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/DELL/source/repos/ArtGalleryManagementSystem/ArtGalleryManagementSystem/Views/Home/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/DELL/source/repos/ArtGalleryManagementSystem/ArtGalleryManagementSystem/Views/Home/PrivacyPolicy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5UG9saWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/DELL/source/repos/ArtGalleryManagementSystem/ArtGalleryManagementSystem/Views/Home/Register.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxSZWdpc3Rlci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/DELL/source/repos/ArtGalleryManagementSystem/ArtGalleryManagementSystem/Views/Home/TermsOfService.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxUZXJtc09mU2VydmljZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/DELL/source/repos/ArtGalleryManagementSystem/ArtGalleryManagementSystem/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/DELL/source/repos/ArtGalleryManagementSystem/ArtGalleryManagementSystem/Views/Shared/_LayoutAdmin.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXRBZG1pbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/DELL/source/repos/ArtGalleryManagementSystem/ArtGalleryManagementSystem/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/DELL/source/repos/ArtGalleryManagementSystem/ArtGalleryManagementSystem/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/DELL/source/repos/ArtGalleryManagementSystem/ArtGalleryManagementSystem/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/DELL/source/repos/ArtGalleryManagementSystem/ArtGalleryManagementSystem/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-l4ufaz97ng

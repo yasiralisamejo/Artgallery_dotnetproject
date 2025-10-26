@@ -1,0 +1,813 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\ArtGalleryManagementSystem.bundle.scp.css",
+      "PackagePath": "staticwebassets\\ArtGalleryManagementSystem.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\.jpg",
+      "PackagePath": "staticwebassets\\images\\.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\01980268-223b-450a-b87f-2b1e657b8766.jpg",
+      "PackagePath": "staticwebassets\\images\\01980268-223b-450a-b87f-2b1e657b8766.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\02afbe14-9556-41c1-983a-58c2acb577d6.jpg",
+      "PackagePath": "staticwebassets\\images\\02afbe14-9556-41c1-983a-58c2acb577d6.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\087f8762-d24a-4104-a6ea-1c416ee623c6.jpeg",
+      "PackagePath": "staticwebassets\\images\\087f8762-d24a-4104-a6ea-1c416ee623c6.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\093da252-a181-4971-bd30-70bf1443299b.jpg",
+      "PackagePath": "staticwebassets\\images\\093da252-a181-4971-bd30-70bf1443299b.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\0c474f39-0eab-458c-976e-3bd4123fcc40.jpg",
+      "PackagePath": "staticwebassets\\images\\0c474f39-0eab-458c-976e-3bd4123fcc40.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\0ce5e867-a08f-4e95-9c56-95713b26e52f.jpg",
+      "PackagePath": "staticwebassets\\images\\0ce5e867-a08f-4e95-9c56-95713b26e52f.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\0fe7541f-849a-4cb5-8fcb-7e087a282dab.jpg",
+      "PackagePath": "staticwebassets\\images\\0fe7541f-849a-4cb5-8fcb-7e087a282dab.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\113f0eb6-c310-47e0-9c64-f1f8a2e642e1.jpg",
+      "PackagePath": "staticwebassets\\images\\113f0eb6-c310-47e0-9c64-f1f8a2e642e1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\13916e20-bf24-43e6-90c6-ae153aba39f7.jpg",
+      "PackagePath": "staticwebassets\\images\\13916e20-bf24-43e6-90c6-ae153aba39f7.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\168f7989-824e-4384-a1d1-090466edb391.jpeg",
+      "PackagePath": "staticwebassets\\images\\168f7989-824e-4384-a1d1-090466edb391.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\1c1f4654-aa00-4254-bdb4-ba06847dfff2.jpg",
+      "PackagePath": "staticwebassets\\images\\1c1f4654-aa00-4254-bdb4-ba06847dfff2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\26fca9c9-148f-47b5-95a1-86850eddc3cb.jpg",
+      "PackagePath": "staticwebassets\\images\\26fca9c9-148f-47b5-95a1-86850eddc3cb.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\2b15854a-37ee-4c45-93ce-510a04300c90.jpg",
+      "PackagePath": "staticwebassets\\images\\2b15854a-37ee-4c45-93ce-510a04300c90.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\2eb2bdc4-ad13-49e2-a6fd-ad5e10a19066.jpg",
+      "PackagePath": "staticwebassets\\images\\2eb2bdc4-ad13-49e2-a6fd-ad5e10a19066.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\2f82c8ad-b2d8-494a-bdc5-9b66833a90f8.jpg",
+      "PackagePath": "staticwebassets\\images\\2f82c8ad-b2d8-494a-bdc5-9b66833a90f8.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\31d94452-47b3-4ea2-946a-e872ec59394d.jpeg",
+      "PackagePath": "staticwebassets\\images\\31d94452-47b3-4ea2-946a-e872ec59394d.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\33b48f8d-2f66-4ab6-9030-6e93cbdba753.jpg",
+      "PackagePath": "staticwebassets\\images\\33b48f8d-2f66-4ab6-9030-6e93cbdba753.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\3dd2cff3-dedd-4fc6-a14c-83cbdb96479b.jpg",
+      "PackagePath": "staticwebassets\\images\\3dd2cff3-dedd-4fc6-a14c-83cbdb96479b.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\417ccb5c-28d1-461d-b733-a17954fbb9c3.jpg",
+      "PackagePath": "staticwebassets\\images\\417ccb5c-28d1-461d-b733-a17954fbb9c3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\44d67028-c106-4cbb-aefb-b0655346457e.jpg",
+      "PackagePath": "staticwebassets\\images\\44d67028-c106-4cbb-aefb-b0655346457e.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\46885b25-5a94-4d32-a85a-77c54ac18c9e.jpg",
+      "PackagePath": "staticwebassets\\images\\46885b25-5a94-4d32-a85a-77c54ac18c9e.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\48194c8f-c8be-4df3-8a9f-526b7e096250.jpg",
+      "PackagePath": "staticwebassets\\images\\48194c8f-c8be-4df3-8a9f-526b7e096250.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\48f1c1ad-dafb-4134-a1e0-2cb8a00d6768.jpg",
+      "PackagePath": "staticwebassets\\images\\48f1c1ad-dafb-4134-a1e0-2cb8a00d6768.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\4e83e436-f07c-4fc4-b955-4c4ce7d189c2.jpg",
+      "PackagePath": "staticwebassets\\images\\4e83e436-f07c-4fc4-b955-4c4ce7d189c2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\4f9e807f-4a9b-4129-a9fd-78f138ab609f.jpg",
+      "PackagePath": "staticwebassets\\images\\4f9e807f-4a9b-4129-a9fd-78f138ab609f.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\56d05d18-ed22-4bad-bcce-79bb3e9942e0.jpg",
+      "PackagePath": "staticwebassets\\images\\56d05d18-ed22-4bad-bcce-79bb3e9942e0.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\5a05b143-d6ea-41c5-970c-429a3ec1d8f7.jpeg",
+      "PackagePath": "staticwebassets\\images\\5a05b143-d6ea-41c5-970c-429a3ec1d8f7.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\73879954-798a-4082-ae43-a1f68368f784.jpg",
+      "PackagePath": "staticwebassets\\images\\73879954-798a-4082-ae43-a1f68368f784.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\79622667-d4fd-4035-80dd-f6bed160d526.jpg",
+      "PackagePath": "staticwebassets\\images\\79622667-d4fd-4035-80dd-f6bed160d526.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\7bb36fe9-fd2f-45a3-a104-dc2251bfe8e7.jpg",
+      "PackagePath": "staticwebassets\\images\\7bb36fe9-fd2f-45a3-a104-dc2251bfe8e7.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\7ecd3e86-4805-4a60-abf6-34c538420b5d.jpg",
+      "PackagePath": "staticwebassets\\images\\7ecd3e86-4805-4a60-abf6-34c538420b5d.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\8828288c-6ed4-4578-966c-6c5568146e53.jpg",
+      "PackagePath": "staticwebassets\\images\\8828288c-6ed4-4578-966c-6c5568146e53.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\88e1625e-96c0-4e7d-98e2-4fd39cbea46d.jpg",
+      "PackagePath": "staticwebassets\\images\\88e1625e-96c0-4e7d-98e2-4fd39cbea46d.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\8d4503c4-f157-47b0-8dea-18b447aa44ef.jpg",
+      "PackagePath": "staticwebassets\\images\\8d4503c4-f157-47b0-8dea-18b447aa44ef.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\8f3056fd-cb39-49cb-bcd4-2074ac22f57f.jpg",
+      "PackagePath": "staticwebassets\\images\\8f3056fd-cb39-49cb-bcd4-2074ac22f57f.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\949dcf38-d740-4356-b970-97fb6e9fe31f.jpg",
+      "PackagePath": "staticwebassets\\images\\949dcf38-d740-4356-b970-97fb6e9fe31f.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\95e5a2c1-387a-4817-8b7d-b78017bc89e8.jpg",
+      "PackagePath": "staticwebassets\\images\\95e5a2c1-387a-4817-8b7d-b78017bc89e8.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\9af15ba7-90c4-4d3e-afa5-039cc874b3de.jpg",
+      "PackagePath": "staticwebassets\\images\\9af15ba7-90c4-4d3e-afa5-039cc874b3de.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\9e8496e1-d8d2-4541-be58-28118a73d9e0.jpg",
+      "PackagePath": "staticwebassets\\images\\9e8496e1-d8d2-4541-be58-28118a73d9e0.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\Acrylic.jpg",
+      "PackagePath": "staticwebassets\\images\\Acrylic.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\CuratedCollection.jpg",
+      "PackagePath": "staticwebassets\\images\\CuratedCollection.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\Hotel-Barrier.jpg",
+      "PackagePath": "staticwebassets\\images\\Hotel-Barrier.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\Kimpton_HotelTheta09252023-1775Print-2000px-1-1161x1536.jpg",
+      "PackagePath": "staticwebassets\\images\\Kimpton_HotelTheta09252023-1775Print-2000px-1-1161x1536.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\Kimpton_HotelTheta09252023-1775Print-2000px-1-774x1024.jpg",
+      "PackagePath": "staticwebassets\\images\\Kimpton_HotelTheta09252023-1775Print-2000px-1-774x1024.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\Logo.jpeg",
+      "PackagePath": "staticwebassets\\images\\Logo.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\P.jpg",
+      "PackagePath": "staticwebassets\\images\\P.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\The-Manchester-Matt-Kisiday-web-24-1024x1536.jpg",
+      "PackagePath": "staticwebassets\\images\\The-Manchester-Matt-Kisiday-web-24-1024x1536.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\a2953f9a-e5e5-4738-b9a2-426550267810.jpg",
+      "PackagePath": "staticwebassets\\images\\a2953f9a-e5e5-4738-b9a2-426550267810.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\a427caca-9090-4ca4-96ba-65211ae23d3f.jpg",
+      "PackagePath": "staticwebassets\\images\\a427caca-9090-4ca4-96ba-65211ae23d3f.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\ab9b80eb-fd48-486f-8af3-55b2218f85a5.jpg",
+      "PackagePath": "staticwebassets\\images\\ab9b80eb-fd48-486f-8af3-55b2218f85a5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\abstract.jpeg",
+      "PackagePath": "staticwebassets\\images\\abstract.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\abstract.jpg",
+      "PackagePath": "staticwebassets\\images\\abstract.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\ad1847e4-31da-4d60-a9ca-c6c0027c0fb7.jpg",
+      "PackagePath": "staticwebassets\\images\\ad1847e4-31da-4d60-a9ca-c6c0027c0fb7.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\ad7cbd01-f13d-4341-a176-d9413b6ab496.jpg",
+      "PackagePath": "staticwebassets\\images\\ad7cbd01-f13d-4341-a176-d9413b6ab496.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\ae92225e-4f6c-404a-a392-d432f53722b4.jpg",
+      "PackagePath": "staticwebassets\\images\\ae92225e-4f6c-404a-a392-d432f53722b4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\af6062f5-873d-4be3-addf-0d59a3d7e693.jpg",
+      "PackagePath": "staticwebassets\\images\\af6062f5-873d-4be3-addf-0d59a3d7e693.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\anna-kalachyan-1.png",
+      "PackagePath": "staticwebassets\\images\\anna-kalachyan-1.png"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\b09aa0b9-2eca-4a21-bd5b-cbfbc93d38b7.jpg",
+      "PackagePath": "staticwebassets\\images\\b09aa0b9-2eca-4a21-bd5b-cbfbc93d38b7.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\b1c1f8a5-fd56-498e-a40c-f4084c58bd99.jpg",
+      "PackagePath": "staticwebassets\\images\\b1c1f8a5-fd56-498e-a40c-f4084c58bd99.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\b331dc3b-913d-418e-8260-10c81980b663.jpg",
+      "PackagePath": "staticwebassets\\images\\b331dc3b-913d-418e-8260-10c81980b663.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\b35f937a-8548-4597-94e5-fc25de135d8b.jpg",
+      "PackagePath": "staticwebassets\\images\\b35f937a-8548-4597-94e5-fc25de135d8b.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\b61e9f0d-a2f5-41b9-ae65-85ca43c8bc75.jpg",
+      "PackagePath": "staticwebassets\\images\\b61e9f0d-a2f5-41b9-ae65-85ca43c8bc75.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\b630ae36-19a1-4d0c-bc25-8ef1cb5f602c.jpg",
+      "PackagePath": "staticwebassets\\images\\b630ae36-19a1-4d0c-bc25-8ef1cb5f602c.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\b76272ae-51b6-4619-aa9e-aa756dd35229.jpg",
+      "PackagePath": "staticwebassets\\images\\b76272ae-51b6-4619-aa9e-aa756dd35229.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\bac1b008-20c5-4517-94e4-eddd9ea3e7a9.jpg",
+      "PackagePath": "staticwebassets\\images\\bac1b008-20c5-4517-94e4-eddd9ea3e7a9.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\be678581-d9ca-4631-a3c5-b510304d2787.jpg",
+      "PackagePath": "staticwebassets\\images\\be678581-d9ca-4631-a3c5-b510304d2787.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\c377c6b1-475e-40a1-af00-e397ccd082ca.jpg",
+      "PackagePath": "staticwebassets\\images\\c377c6b1-475e-40a1-af00-e397ccd082ca.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\calligraphy.jpg",
+      "PackagePath": "staticwebassets\\images\\calligraphy.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\cfb45a2b-bf08-44ff-a1ea-099d005ada45.jpg",
+      "PackagePath": "staticwebassets\\images\\cfb45a2b-bf08-44ff-a1ea-099d005ada45.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\cfbdf15c-f9a1-4d6c-bb66-62097a85d7fd.jpg",
+      "PackagePath": "staticwebassets\\images\\cfbdf15c-f9a1-4d6c-bb66-62097a85d7fd.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\cff52a2c-7d19-4101-8907-1a46e05fc5d8.jpg",
+      "PackagePath": "staticwebassets\\images\\cff52a2c-7d19-4101-8907-1a46e05fc5d8.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\curated-banner.avif",
+      "PackagePath": "staticwebassets\\images\\curated-banner.avif"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\d17b6fb9-21e8-4841-ada4-2a88868eb88f.jpg",
+      "PackagePath": "staticwebassets\\images\\d17b6fb9-21e8-4841-ada4-2a88868eb88f.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\d375316e-ac27-4ff2-98f4-edc185f754e5.jpg",
+      "PackagePath": "staticwebassets\\images\\d375316e-ac27-4ff2-98f4-edc185f754e5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\d5a58988-c7a3-47ff-98c3-794f1c3da9ee.jpg",
+      "PackagePath": "staticwebassets\\images\\d5a58988-c7a3-47ff-98c3-794f1c3da9ee.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\d9a3f402-c9c0-404e-b03a-e0d2ad2462d4.jpg",
+      "PackagePath": "staticwebassets\\images\\d9a3f402-c9c0-404e-b03a-e0d2ad2462d4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\da561f22-0a4d-477f-ac1c-1674bd56610d.jpg",
+      "PackagePath": "staticwebassets\\images\\da561f22-0a4d-477f-ac1c-1674bd56610d.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\da7227c6-cfa4-4c0d-901f-54867e4f5e02.jpg",
+      "PackagePath": "staticwebassets\\images\\da7227c6-cfa4-4c0d-901f-54867e4f5e02.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\db7a04d5-4ba6-45d2-aebc-fc7f01598ad9.jpg",
+      "PackagePath": "staticwebassets\\images\\db7a04d5-4ba6-45d2-aebc-fc7f01598ad9.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\dc89ca4f-6202-40be-ae1b-d8bab5bd4bc2.jpg",
+      "PackagePath": "staticwebassets\\images\\dc89ca4f-6202-40be-ae1b-d8bab5bd4bc2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\dd9e6230-d535-49d0-b327-e3fb555ff380.jpg",
+      "PackagePath": "staticwebassets\\images\\dd9e6230-d535-49d0-b327-e3fb555ff380.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\discover.jpg",
+      "PackagePath": "staticwebassets\\images\\discover.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\discover2.jpg",
+      "PackagePath": "staticwebassets\\images\\discover2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\discover3.jpg",
+      "PackagePath": "staticwebassets\\images\\discover3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\download (7).jpg",
+      "PackagePath": "staticwebassets\\images\\download (7).jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\drawing.jpg",
+      "PackagePath": "staticwebassets\\images\\drawing.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\drawingAnimals.jpg",
+      "PackagePath": "staticwebassets\\images\\drawingAnimals.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\e5d46fb7-55c4-4558-8825-6408d62cbe6c.jpg",
+      "PackagePath": "staticwebassets\\images\\e5d46fb7-55c4-4558-8825-6408d62cbe6c.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\e628a358-5c7f-4d2d-9172-a959c9e31634.jpg",
+      "PackagePath": "staticwebassets\\images\\e628a358-5c7f-4d2d-9172-a959c9e31634.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\e86b3e85-c5f0-43f4-8ac2-765a0f70a508.jpg",
+      "PackagePath": "staticwebassets\\images\\e86b3e85-c5f0-43f4-8ac2-765a0f70a508.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\eae3f821-cd2b-437f-9ce9-61dbd796cf65.jpg",
+      "PackagePath": "staticwebassets\\images\\eae3f821-cd2b-437f-9ce9-61dbd796cf65.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\ef6f3c29-e501-4825-bb7d-159cccda79a6.jpg",
+      "PackagePath": "staticwebassets\\images\\ef6f3c29-e501-4825-bb7d-159cccda79a6.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\explore2.jpg",
+      "PackagePath": "staticwebassets\\images\\explore2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\explore3.jpg",
+      "PackagePath": "staticwebassets\\images\\explore3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\explore4.jpg",
+      "PackagePath": "staticwebassets\\images\\explore4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\f28bef6f-b649-46b0-b5b1-402c0adc0025.jpg",
+      "PackagePath": "staticwebassets\\images\\f28bef6f-b649-46b0-b5b1-402c0adc0025.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\f33f1ab0-73db-4c78-9ac2-c9d4940369c2.jpg",
+      "PackagePath": "staticwebassets\\images\\f33f1ab0-73db-4c78-9ac2-c9d4940369c2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\f57943db-2017-46df-bcd7-1fffc98ebbfa.jpg",
+      "PackagePath": "staticwebassets\\images\\f57943db-2017-46df-bcd7-1fffc98ebbfa.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\f81ef568-cc12-4444-8837-43c0d515703c.jpg",
+      "PackagePath": "staticwebassets\\images\\f81ef568-cc12-4444-8837-43c0d515703c.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\f82e8b91-5452-4c7f-b490-c836a2710c74.jpg",
+      "PackagePath": "staticwebassets\\images\\f82e8b91-5452-4c7f-b490-c836a2710c74.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\featured1.jpg",
+      "PackagePath": "staticwebassets\\images\\featured1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\featured2.jpg",
+      "PackagePath": "staticwebassets\\images\\featured2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\featured3.jpg",
+      "PackagePath": "staticwebassets\\images\\featured3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\featured4.jpg",
+      "PackagePath": "staticwebassets\\images\\featured4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\featured5.jpg",
+      "PackagePath": "staticwebassets\\images\\featured5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\featured6.jpg",
+      "PackagePath": "staticwebassets\\images\\featured6.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\hands-7631145_1280.jpg",
+      "PackagePath": "staticwebassets\\images\\hands-7631145_1280.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\landscape-banner.jpg",
+      "PackagePath": "staticwebassets\\images\\landscape-banner.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\largework-banner.jpg",
+      "PackagePath": "staticwebassets\\images\\largework-banner.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\modernart-banner.jpg",
+      "PackagePath": "staticwebassets\\images\\modernart-banner.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\oilpaintings-banner.jpg",
+      "PackagePath": "staticwebassets\\images\\oilpaintings-banner.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\painting.jpg",
+      "PackagePath": "staticwebassets\\images\\painting.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\photography.jpg",
+      "PackagePath": "staticwebassets\\images\\photography.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\print.jpg",
+      "PackagePath": "staticwebassets\\images\\print.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\rebecca.jpg",
+      "PackagePath": "staticwebassets\\images\\rebecca.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\sculpture-banner.jpg",
+      "PackagePath": "staticwebassets\\images\\sculpture-banner.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\sculpture.jpg",
+      "PackagePath": "staticwebassets\\images\\sculpture.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\sculpture1.jpg",
+      "PackagePath": "staticwebassets\\images\\sculpture1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\sculpture2.jpg",
+      "PackagePath": "staticwebassets\\images\\sculpture2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\slider1.jpg",
+      "PackagePath": "staticwebassets\\images\\slider1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\slider2.jpg",
+      "PackagePath": "staticwebassets\\images\\slider2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\slider3.jpg",
+      "PackagePath": "staticwebassets\\images\\slider3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\summer-2025.jpg",
+      "PackagePath": "staticwebassets\\images\\summer-2025.jpg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\images\\why-saatchi.jpeg",
+      "PackagePath": "staticwebassets\\images\\why-saatchi.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\tailwindcss\\base.css",
+      "PackagePath": "staticwebassets\\tailwindcss\\base.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\tailwindcss\\base.min.css",
+      "PackagePath": "staticwebassets\\tailwindcss\\base.min.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\tailwindcss\\components.css",
+      "PackagePath": "staticwebassets\\tailwindcss\\components.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\tailwindcss\\components.min.css",
+      "PackagePath": "staticwebassets\\tailwindcss\\components.min.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\tailwindcss\\tailwind-dark.css",
+      "PackagePath": "staticwebassets\\tailwindcss\\tailwind-dark.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\tailwindcss\\tailwind-dark.min.css",
+      "PackagePath": "staticwebassets\\tailwindcss\\tailwind-dark.min.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\tailwindcss\\tailwind-experimental.css",
+      "PackagePath": "staticwebassets\\tailwindcss\\tailwind-experimental.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\tailwindcss\\tailwind-experimental.min.css",
+      "PackagePath": "staticwebassets\\tailwindcss\\tailwind-experimental.min.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\tailwindcss\\tailwind.css",
+      "PackagePath": "staticwebassets\\tailwindcss\\tailwind.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\tailwindcss\\tailwind.min.css",
+      "PackagePath": "staticwebassets\\tailwindcss\\tailwind.min.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\tailwindcss\\utilities.css",
+      "PackagePath": "staticwebassets\\tailwindcss\\utilities.css"
+    },
+    {
+      "Id": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\wwwroot\\tailwindcss\\utilities.min.css",
+      "PackagePath": "staticwebassets\\tailwindcss\\utilities.min.css"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.ArtGalleryManagementSystem.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.ArtGalleryManagementSystem.props",
+      "PackagePath": "build\\ArtGalleryManagementSystem.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.ArtGalleryManagementSystem.props",
+      "PackagePath": "buildMultiTargeting\\ArtGalleryManagementSystem.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.ArtGalleryManagementSystem.props",
+      "PackagePath": "buildTransitive\\ArtGalleryManagementSystem.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

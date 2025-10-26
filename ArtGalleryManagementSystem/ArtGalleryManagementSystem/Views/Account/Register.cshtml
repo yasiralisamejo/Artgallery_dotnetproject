@@ -1,0 +1,85 @@
+﻿@model RegisterViewModel
+<style>
+    input:-webkit-autofill {
+        box-shadow: 0 0 0px 1000px white inset !important;
+        -webkit-text-fill-color: #000 !important;
+        transition: background-color 5000s ease-in-out 0s;
+    }
+</style>
+
+<div class="min-h-screen bg-gradient-to-br from-indigo-100 via-purple-100 to-pink-100 flex flex-col justify-center items-center px-4 pt-20 pb-20">
+    <!-- pt-20 pb-20 gives vertical spacing from navbar/footer or page edges -->
+
+    <div class="bg-white rounded-3xl shadow-2xl max-w-md w-full p-10 ring-1 ring-gray-300">
+        <h2 class="text-3xl font-extrabold mb-8 text-center text-indigo-700 tracking-wide">Create Your Account</h2>
+
+        <form asp-action="Register" method="post" autocomplete="off" class="space-y-6">
+            <div asp-validation-summary="All" class="text-red-600 text-sm mb-2"></div>
+
+            <div>
+                <label asp-for="FullName" class="block text-gray-700 font-medium mb-2">Full Name</label>
+                <input asp-for="FullName" autocomplete="off"
+                       class="w-full px-5 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-4 focus:ring-indigo-400 transition" />
+                <span asp-validation-for="FullName" class="text-red-600 text-sm mt-1 block"></span>
+            </div>
+
+            <div>
+                <label asp-for="Email" class="block text-gray-700 font-medium mb-2">Email</label>
+                <input asp-for ="Email" autocomplete="nope"
+                       class="w-full px-5 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-4 focus:ring-indigo-400 transition" />
+                <span asp-validation-for="Email" class="text-red-600 text-sm mt-1 block"></span>
+            </div>
+
+            <div>
+                <label asp-for="Password" class="block text-gray-700 font-medium mb-2">Password</label>
+                <input asp-for="Password" autocomplete="off"
+                       class="w-full px-5 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-4 focus:ring-indigo-400 transition" />
+                <span asp-validation-for="Password" class="text-red-600 text-sm mt-1 block"></span>
+            </div>
+
+            <div>
+                <label asp-for="Role" class="block text-gray-700 font-medium mb-2">Select Role</label>
+                <select asp-for="Role" id="role-select"
+                        class="w-full px-5 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-4 focus:ring-indigo-400 transition">
+                    <option value="USER">User</option>
+                    <option value="ADMIN">Admin</option>
+                </select>
+                <span asp-validation-for="Role" class="text-red-600 text-sm mt-1 block"></span>
+            </div>
+
+            <div id="admin-code-div" class="hidden">
+                <label asp-for="AdminSecretCode" class="block text-gray-700 font-medium mb-2">Admin Secret Code</label>
+                <input asp-for="AdminSecretCode" id="AdminSecretCode" placeholder="Enter Admin Code" autocomplete="off"
+                       class="w-full px-5 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-4 focus:ring-indigo-400 transition" />
+                <span asp-validation-for="AdminSecretCode" class="text-red-600 text-sm mt-1 block"></span>
+            </div>
+
+            <button type="submit"
+                    class="w-full py-3 bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600
+                           rounded-xl text-white font-semibold shadow-lg hover:from-pink-600 hover:via-purple-700 hover:to-indigo-700
+                           transition duration-300">
+                Register
+            </button>
+        </form>
+    </div>
+</div>
+
+<partial name="_ValidationScriptsPartial" />
+
+<script>
+    const roleSelect = document.getElementById('role-select');
+    const adminCodeDiv = document.getElementById('admin-code-div');
+    const adminCodeInput = document.getElementById('AdminSecretCode');
+
+    function toggleAdminCode() {
+        if (roleSelect.value === 'ADMIN') {
+            adminCodeDiv.classList.remove('hidden');
+        } else {
+            adminCodeDiv.classList.add('hidden');
+            adminCodeInput.value = ''; // Clear input but keep enabled
+        }
+    }
+
+    roleSelect.addEventListener('change', toggleAdminCode);
+    toggleAdminCode();
+</script>

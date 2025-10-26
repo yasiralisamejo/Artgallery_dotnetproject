@@ -1,0 +1,34 @@
+﻿@model RegisterViewModel
+
+<div class="max-w-md mx-auto mt-10 p-6 bg-white shadow-md rounded-lg">
+    <h2 class="text-2xl font-semibold mb-4 text-center">Sign Up</h2>
+
+    <form asp-action="Register" method="post">
+        <div class="mb-4">
+            <label asp-for="FullName" class="block text-gray-700">Full Name</label>
+            <input asp-for="FullName" class="w-full px-4 py-2 border rounded-lg" />
+        </div>
+
+        <div class="mb-4">
+            <label asp-for="Email" class="block text-gray-700">Email</label>
+            <input asp-for="Email" class="w-full px-4 py-2 border rounded-lg" />
+        </div>
+
+        <div class="mb-4">
+            <label asp-for="Password" class="block text-gray-700">Password</label>
+            <input asp-for="Password" type="password" class="w-full px-4 py-2 border rounded-lg" />
+        </div>
+
+        <div class="mb-4">
+            <label asp-for="Role" class="block text-gray-700">Role</label>
+            <select asp-for="Role" class="w-full px-4 py-2 border rounded-lg">
+                <option value="User">User</option>
+                <option value="Admin">Admin</option>
+            </select>
+        </div>
+
+        <button type="submit" class="w-full bg-blue-600 text-white py-2 rounded-lg hover:bg-blue-700 transition">
+            Register
+        </button>
+    </form>
+</div>

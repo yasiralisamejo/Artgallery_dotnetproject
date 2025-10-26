@@ -1,0 +1,82 @@
+﻿@model ArtworkViewModel
+
+@{
+    ViewData["Title"] = "Add Artwork";
+}
+
+<div class="flex items-center justify-center min-h-screen bg-gradient-to-br from-indigo-100 to-blue-200 p-6">
+    <div class="relative bg-white max-w-2xl w-full rounded-3xl shadow-xl p-8 transform transition-transform duration-700 hover:scale-105 hover:rotate-[0.5deg] hover:shadow-2xl">
+        <h2 class="text-3xl font-bold text-center text-indigo-700 mb-6">🎨 Add New Artwork</h2>
+
+        @if (Model.CategoryId == null)
+        {
+            <div class="text-red-600 bg-red-100 p-4 rounded-lg shadow">
+                ⚠️ Category not selected. Please go back and try again.
+            </div>
+        }
+        else
+        {
+            <form asp-action="AddArtwork" method="post" enctype="multipart/form-data">
+                @Html.AntiForgeryToken()
+                <input type="hidden" asp-for="CategoryId" />
+
+                <!-- Title -->
+                <div class="mb-4">
+                    <label asp-for="Title" class="block font-semibold text-gray-700">Title</label>
+                    <input asp-for="Title" class="w-full px-4 py-2 border rounded-lg shadow-sm" />
+                    <span asp-validation-for="Title" class="text-red-500 text-sm"></span>
+                </div>
+
+                <!-- Artist Name -->
+                <div class="mb-4">
+                    <label asp-for="ArtistName" class="block font-semibold text-gray-700">Artist Name</label>
+                    <input asp-for="ArtistName" class="w-full px-4 py-2 border rounded-lg shadow-sm" />
+                    <span asp-validation-for="ArtistName" class="text-red-500 text-sm"></span>
+                </div>
+
+                <!-- Description -->
+                <div class="mb-4">
+                    <label asp-for="Description" class="block font-semibold text-gray-700">Description</label>
+                    <textarea asp-for="Description" rows="3" class="w-full px-4 py-2 border rounded-lg shadow-sm"></textarea>
+                </div>
+
+                <!-- Price -->
+                <div class="mb-4">
+                    <label asp-for="Price" class="block font-semibold text-gray-700">Price (PKR)</label>
+                    <input asp-for="Price" class="w-full px-4 py-2 border rounded-lg shadow-sm" />
+                    <span asp-validation-for="Price" class="text-red-500 text-sm"></span>
+                </div>
+
+                <!-- Image Uploads (1–3 optional) -->
+                <div class="mb-6">
+                    <label class="block font-semibold text-gray-700">Upload 1 to 3 Images</label>
+
+                    <input name="Images" type="file" accept=".jpg,.jpeg,.png"
+                           class="image-input w-full mb-2 px-4 py-2 border rounded-lg bg-gray-50" />
+
+                    <input name="Images" type="file" accept=".jpg,.jpeg,.png"
+                           class="image-input w-full mb-2 px-4 py-2 border rounded-lg bg-gray-50" />
+
+                    <input name="Images" type="file" accept=".jpg,.jpeg,.png"
+                           class="image-input w-full px-4 py-2 border rounded-lg bg-gray-50" />
+
+                    <span asp-validation-for="Images" class="text-red-500 text-sm"></span>
+                </div>
+
+                <!-- Submit -->
+                <div class="text-center">
+                    <button type="submit"
+                            class="bg-indigo-600 hover:bg-indigo-700 text-white font-semibold px-6 py-3 rounded-xl shadow-md hover:shadow-xl transform hover:scale-105">
+                        🚀 Submit Artwork
+                    </button>
+                </div>
+            </form>
+        }
+
+        <div class="absolute inset-0 rounded-3xl border-4 border-transparent hover:border-indigo-500 transition-all duration-700 pointer-events-none"></div>
+    </div>
+</div>
+
+@section Scripts {
+    @await Html.PartialAsync("_ValidationScriptsPartial")
+}

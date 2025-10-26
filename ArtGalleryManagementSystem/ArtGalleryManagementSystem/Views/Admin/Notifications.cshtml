@@ -1,0 +1,40 @@
+﻿@model AdminNotificationsViewModel
+
+<h2 class="text-2xl font-bold mb-4">Notifications</h2>
+
+<!-- 🔵 Pending Payments -->
+@if (Model.PendingPayments.Any())
+{
+    <div class="mb-6">
+        <h3 class="text-xl font-semibold text-red-600 mb-2">Payment Alerts</h3>
+        <ul class="space-y-2">
+            @foreach (var payment in Model.PendingPayments)
+            {
+                <li class="bg-red-100 p-4 rounded">
+                    <strong>@payment.CardHolderName</strong> placed an order of
+                    <span class="text-indigo-700 font-bold">PKR @payment.Amount.ToString("N0")</span>
+                    on @payment.PaymentDate.ToString("dd MMM yyyy").
+                    <a href="/Admin/ManagePayments" class="underline ml-2 text-blue-600">Review</a>
+                </li>
+            }
+        </ul>
+    </div>
+}
+
+<!-- 🟢 Contact Messages -->
+@if (Model.ContactMessages.Any())
+{
+    <div>
+        <h3 class="text-xl font-semibold text-gray-700 mb-2">User Messages</h3>
+        <ul class="space-y-2">
+            @foreach (var msg in Model.ContactMessages)
+            {
+                <li class="bg-white shadow p-4 rounded">
+                    <strong>@msg.Name</strong> - @msg.Email
+                    <p class="text-gray-600 mt-2">@msg.Message</p>
+                    <small class="text-xs text-gray-500">@msg.SubmittedAt.ToString("dd MMM yyyy hh:mm tt")</small>
+                </li>
+            }
+        </ul>
+    </div>
+}

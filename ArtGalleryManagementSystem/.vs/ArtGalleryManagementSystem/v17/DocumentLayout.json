@@ -1,0 +1,201 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1CEBE61E-5308-449B-B8BA-9FA1EB87D584}|ArtGalleryManagementSystem\\ArtGalleryManagementSystem.csproj|c:\\users\\dell\\source\\repos\\artgallerymanagementsystem\\artgallerymanagementsystem\\views\\cart\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1CEBE61E-5308-449B-B8BA-9FA1EB87D584}|ArtGalleryManagementSystem\\ArtGalleryManagementSystem.csproj|solutionrelative:artgallerymanagementsystem\\views\\cart\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CEBE61E-5308-449B-B8BA-9FA1EB87D584}|ArtGalleryManagementSystem\\ArtGalleryManagementSystem.csproj|c:\\users\\dell\\source\\repos\\artgallerymanagementsystem\\artgallerymanagementsystem\\views\\cart\\ordersuccess.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1CEBE61E-5308-449B-B8BA-9FA1EB87D584}|ArtGalleryManagementSystem\\ArtGalleryManagementSystem.csproj|solutionrelative:artgallerymanagementsystem\\views\\cart\\ordersuccess.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CEBE61E-5308-449B-B8BA-9FA1EB87D584}|ArtGalleryManagementSystem\\ArtGalleryManagementSystem.csproj|c:\\users\\dell\\source\\repos\\artgallerymanagementsystem\\artgallerymanagementsystem\\controllers\\cartcontrollercs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CEBE61E-5308-449B-B8BA-9FA1EB87D584}|ArtGalleryManagementSystem\\ArtGalleryManagementSystem.csproj|solutionrelative:artgallerymanagementsystem\\controllers\\cartcontrollercs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CEBE61E-5308-449B-B8BA-9FA1EB87D584}|ArtGalleryManagementSystem\\ArtGalleryManagementSystem.csproj|c:\\users\\dell\\source\\repos\\artgallerymanagementsystem\\artgallerymanagementsystem\\models\\paymentinfoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CEBE61E-5308-449B-B8BA-9FA1EB87D584}|ArtGalleryManagementSystem\\ArtGalleryManagementSystem.csproj|solutionrelative:artgallerymanagementsystem\\models\\paymentinfoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CEBE61E-5308-449B-B8BA-9FA1EB87D584}|ArtGalleryManagementSystem\\ArtGalleryManagementSystem.csproj|c:\\users\\dell\\source\\repos\\artgallerymanagementsystem\\artgallerymanagementsystem\\models\\billinginfoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CEBE61E-5308-449B-B8BA-9FA1EB87D584}|ArtGalleryManagementSystem\\ArtGalleryManagementSystem.csproj|solutionrelative:artgallerymanagementsystem\\models\\billinginfoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CEBE61E-5308-449B-B8BA-9FA1EB87D584}|ArtGalleryManagementSystem\\ArtGalleryManagementSystem.csproj|c:\\users\\dell\\source\\repos\\artgallerymanagementsystem\\artgallerymanagementsystem\\models\\checkoutviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CEBE61E-5308-449B-B8BA-9FA1EB87D584}|ArtGalleryManagementSystem\\ArtGalleryManagementSystem.csproj|solutionrelative:artgallerymanagementsystem\\models\\checkoutviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CEBE61E-5308-449B-B8BA-9FA1EB87D584}|ArtGalleryManagementSystem\\ArtGalleryManagementSystem.csproj|c:\\users\\dell\\source\\repos\\artgallerymanagementsystem\\artgallerymanagementsystem\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CEBE61E-5308-449B-B8BA-9FA1EB87D584}|ArtGalleryManagementSystem\\ArtGalleryManagementSystem.csproj|solutionrelative:artgallerymanagementsystem\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CEBE61E-5308-449B-B8BA-9FA1EB87D584}|ArtGalleryManagementSystem\\ArtGalleryManagementSystem.csproj|c:\\users\\dell\\source\\repos\\artgallerymanagementsystem\\artgallerymanagementsystem\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CEBE61E-5308-449B-B8BA-9FA1EB87D584}|ArtGalleryManagementSystem\\ArtGalleryManagementSystem.csproj|solutionrelative:artgallerymanagementsystem\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CEBE61E-5308-449B-B8BA-9FA1EB87D584}|ArtGalleryManagementSystem\\ArtGalleryManagementSystem.csproj|c:\\users\\dell\\source\\repos\\artgallerymanagementsystem\\artgallerymanagementsystem\\models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CEBE61E-5308-449B-B8BA-9FA1EB87D584}|ArtGalleryManagementSystem\\ArtGalleryManagementSystem.csproj|solutionrelative:artgallerymanagementsystem\\models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Checkout.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\Views\\Cart\\Checkout.cshtml",
+              "RelativeDocumentMoniker": "ArtGalleryManagementSystem\\Views\\Cart\\Checkout.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\Views\\Cart\\Checkout.cshtml*",
+              "RelativeToolTip": "ArtGalleryManagementSystem\\Views\\Cart\\Checkout.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALEAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-18T17:22:12.022Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\Models\\OrderItem.cs",
+              "RelativeDocumentMoniker": "ArtGalleryManagementSystem\\Models\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\Models\\OrderItem.cs",
+              "RelativeToolTip": "ArtGalleryManagementSystem\\Models\\OrderItem.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAuwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T19:03:08.181Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "ArtGalleryManagementSystem\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\Models\\Order.cs",
+              "RelativeToolTip": "ArtGalleryManagementSystem\\Models\\Order.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA7wCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T17:59:54.621Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CartControllercs.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\Controllers\\CartControllercs.cs",
+              "RelativeDocumentMoniker": "ArtGalleryManagementSystem\\Controllers\\CartControllercs.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\Controllers\\CartControllercs.cs",
+              "RelativeToolTip": "ArtGalleryManagementSystem\\Controllers\\CartControllercs.cs",
+              "ViewState": "AgIAAOIAAACA/DgyEUcuwO4AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T17:21:37.63Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrderSuccess.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\Views\\Cart\\OrderSuccess.cshtml",
+              "RelativeDocumentMoniker": "ArtGalleryManagementSystem\\Views\\Cart\\OrderSuccess.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\Views\\Cart\\OrderSuccess.cshtml",
+              "RelativeToolTip": "ArtGalleryManagementSystem\\Views\\Cart\\OrderSuccess.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-19T09:35:36.951Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PaymentInfoViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\Models\\PaymentInfoViewModel.cs",
+              "RelativeDocumentMoniker": "ArtGalleryManagementSystem\\Models\\PaymentInfoViewModel.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\Models\\PaymentInfoViewModel.cs",
+              "RelativeToolTip": "ArtGalleryManagementSystem\\Models\\PaymentInfoViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T06:26:13.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\Models\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "ArtGalleryManagementSystem\\Models\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\Models\\ApplicationDbContext.cs",
+              "RelativeToolTip": "ArtGalleryManagementSystem\\Models\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAAB0AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T05:57:42.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BillingInfoViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\Models\\BillingInfoViewModel.cs",
+              "RelativeDocumentMoniker": "ArtGalleryManagementSystem\\Models\\BillingInfoViewModel.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\Models\\BillingInfoViewModel.cs",
+              "RelativeToolTip": "ArtGalleryManagementSystem\\Models\\BillingInfoViewModel.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAADwvy0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T05:21:53.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CheckoutViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\Models\\CheckoutViewModel.cs",
+              "RelativeDocumentMoniker": "ArtGalleryManagementSystem\\Models\\CheckoutViewModel.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ArtGalleryManagementSystem\\ArtGalleryManagementSystem\\Models\\CheckoutViewModel.cs",
+              "RelativeToolTip": "ArtGalleryManagementSystem\\Models\\CheckoutViewModel.cs",
+              "ViewState": "AgIAAAMAAADAuds6je8iwBsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T21:18:52.127Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

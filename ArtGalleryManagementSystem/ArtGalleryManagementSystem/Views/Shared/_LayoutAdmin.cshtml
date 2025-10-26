@@ -1,0 +1,158 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>@ViewBag.Title</title>
+    <link href="~/tailwindcss/tailwind.css" rel="stylesheet" />
+    <link href="~/tailwindcss/tailwind.min.css" rel="stylesheet"/>
+    <!-- Flowbite CSS & JS CDN -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/flowbite/1.7.0/flowbite.min.css" rel="stylesheet" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/flowbite/1.7.0/flowbite.min.js"></script>
+</head>
+<body>
+
+    @using ArtGalleryManagementSystem.Data
+    @inject ApplicationDbContext _context
+
+    @{
+        var newPayments = _context.PaymentTransactions
+        .Where(p => p.Status == "Pending" && !p.IsAdminNotified)
+        .Count();
+    }
+
+    <nav class="bg-white border-gray-200 dark:bg-gray-900 dark:border-gray-700 px-4 py-2">
+        <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto">
+
+            <!-- 🔹 Logo & Text -->
+            <a href="/" class="flex items-center space-x-3 group">
+                <div class="relative">
+                    <img src="~/images/Logo.jpeg"
+                         class="h-10 w-10 rounded-full shadow-lg group-hover:rotate-[8deg] transition-all duration-300"
+                         alt="Logo" />
+                    <div class="absolute top-0 left-0 h-full w-full rounded-full bg-indigo-500 blur-xl opacity-30 scale-105 group-hover:opacity-50 group-hover:scale-110 transition-all duration-500"></div>
+                </div>
+                <span class="text-3xl font-extrabold bg-gradient-to-r from-indigo-600 via-purple-500 to-pink-500 bg-clip-text text-transparent tracking-wider group-hover:tracking-widest transition-all duration-300">
+                    ArtGallery
+                </span>
+            </a>
+
+            <!-- 🔹 Hamburger Button for Mobile -->
+            <button data-collapse-toggle="navbar-dropdown" type="button"
+                    class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-gray-500 rounded-lg md:hidden hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-gray-200 dark:text-gray-400 dark:hover:bg-gray-700 dark:focus:ring-gray-600"
+                    aria-controls="navbar-dropdown" aria-expanded="false">
+                <span class="sr-only">Open main menu</span>
+                <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 14">
+                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                          stroke-width="2" d="M1 1h15M1 7h15M1 13h15" />
+                </svg>
+            </button>
+
+            <!-- 🔹 Navigation Menu -->
+            <div class="hidden w-full md:block md:w-auto" id="navbar-dropdown">
+                <ul class="flex flex-col font-medium p-4 md:p-0 mt-4 border border-gray-100 rounded-lg bg-gray-50
+                        md:flex-row md:space-x-8 md:mt-0 md:border-0 md:bg-white dark:bg-gray-800
+                        md:dark:bg-gray-900 dark:border-gray-700">
+
+                    <!-- Dashboard -->
+                    <li>
+                        <a href="/Admin"
+                           class="block py-2 px-3 text-white bg-blue-700 rounded-sm md:bg-transparent md:text-blue-700 md:p-0 md:dark:text-blue-500 dark:bg-blue-600 md:dark:bg-transparent"
+                           aria-current="page">Dashboard</a>
+                    </li>
+
+                    <!-- Add Artwork -->
+                    <li>
+                        <a href="/Admin/SelectCategory"
+                           class="block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent
+                              md:border-0 md:hover:text-blue-700 md:p-0 dark:text-white md:dark:hover:text-blue-500
+                              dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent">
+                            Add Artwork
+                        </a>
+                    </li>
+
+                    <!-- Payments -->
+                    <li>
+                        <a href="/Admin/ManagePayments"
+                           class="block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent
+                              md:border-0 md:hover:text-blue-700 md:p-0 dark:text-white md:dark:hover:text-blue-500
+                              dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent">
+                            Payments
+                        </a>
+                    </li>
+
+                    <!-- Notifications -->
+                    <li class="relative">
+                        <a href="/Admin/SendNotifications"
+                           class="block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent
+                              md:border-0 md:hover:text-blue-700 md:p-0 dark:text-white md:dark:hover:text-blue-500
+                              dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent">
+                            Notifications
+                            @if (newPayments > 0)
+                            {
+                                <span class="absolute -top-1 -right-2 inline-flex items-center justify-center px-2 py-1 text-xs font-bold text-white bg-red-600 rounded-full animate-pulse">
+                                    @newPayments
+                                </span>
+                            }
+                        </a>
+                    </li>
+
+                    <!-- Logout -->
+                    <li>
+                        <form method="post" asp-controller="Account" asp-action="Logout">
+                            <button type="submit"
+                                    class="w-full text-left px-4 py-2 text-sm text-gray-700 hover:bg-gray-100
+                                       dark:text-gray-200 dark:hover:bg-gray-600 dark:hover:text-white">
+                                Logout
+                            </button>
+                        </form>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+
+    <div>
+        @RenderBody()
+        
+
+        
+    </div>
+    <footer class="bg-gray-100 dark:bg-gray-900 text-gray-700 dark:text-gray-300 py-6">
+        <div class="max-w-screen-xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center">
+
+            <div class="mb-4 md:mb-0">
+                <a href="/" class="text-xl font-bold hover:text-blue-600 dark:hover:text-blue-400">Online Art Gallery</a>
+                <p class="text-sm mt-1">© 2025 All rights reserved.</p>
+            </div>
+
+            <div class="flex space-x-6">
+                <a href="/about" class="hover:text-blue-600 dark:hover:text-blue-400">About Us</a>
+                <a href="/contact" class="hover:text-blue-600 dark:hover:text-blue-400">Contact</a>
+                <a href="/privacy" class="hover:text-blue-600 dark:hover:text-blue-400">Privacy Policy</a>
+                <a href="/terms" class="hover:text-blue-600 dark:hover:text-blue-400">Terms of Service</a>
+            </div>
+
+        </div>
+    </footer>
+     <script src="https://unpkg.com/flowbite@1.6.5/dist/flowbite.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/your-js-library.js"></script>
+
+    <!-- jQuery first -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <!-- Then the validation scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.5/dist/jquery.validate.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/jquery-validation-unobtrusive@3.2.12/jquery.validate.unobtrusive.min.js"></script>
+
+
+    @RenderSection("Scripts", required: false)
+
+    
+</body>
+</html>
+
+ 
+ 

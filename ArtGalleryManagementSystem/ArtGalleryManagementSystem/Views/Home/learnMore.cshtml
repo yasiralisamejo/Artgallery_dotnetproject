@@ -1,0 +1,178 @@
+﻿<!-- 🔵 Background Image Section with Overlay and Promo Card -->
+<section class="relative h-screen bg-cover bg-center" style="background-image: url('/images/slider3.jpg');">
+    <!-- Black Overlay -->
+    <div class="absolute inset-0 bg-black bg-opacity-60"></div>
+
+    <!-- Promo Card -->
+    <div class="relative z-10 flex items-center justify-center h-full px-4">
+        <div class="bg-white bg-opacity-90 rounded-2xl shadow-lg max-w-2xl w-full p-8 text-center">
+            <h2 class="text-3xl font-semibold tracking-tight text-gray-800 mb-4">
+                Collect More, Earn More
+            </h2>
+            <p class="text-base text-gray-600 leading-relaxed mb-6">
+                Spend $500 or more on original art and receive up to $300 in gift cards.
+            </p>
+
+            <!-- Gift Card Tiers -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
+                <div class="bg-indigo-100 rounded-lg py-4 px-3">
+                    <p class="text-lg font-semibold text-indigo-700">$50</p>
+                    <p class="text-sm text-gray-700">When you spend $500+</p>
+                </div>
+                <div class="bg-indigo-200 rounded-lg py-4 px-3">
+                    <p class="text-lg font-semibold text-indigo-800">$150</p>
+                    <p class="text-sm text-gray-700">When you spend $1,200+</p>
+                </div>
+                <div class="bg-indigo-300 rounded-lg py-4 px-3">
+                    <p class="text-lg font-semibold text-indigo-900">$300</p>
+                    <p class="text-sm text-gray-700">When you spend $2,000+</p>
+                </div>
+            </div>
+
+            <!-- CTA Button -->
+            <a asp-controller="AllArtWorks" asp-action="Index"
+               class="inline-block px-6 py-3 bg-indigo-600 text-white rounded-full hover:bg-indigo-700 transition">
+                Shop the Latest Collections
+            </a>
+        </div>
+    </div>
+</section>
+
+
+
+<section class="bg-gray-100 py-16 px-6">
+    <div class="max-w-6xl mx-auto text-center mb-12">
+        <h2 class="text-4xl font-semibold text-gray-800 mb-3 font-serif">How It Works</h2>
+        <p class="text-gray-600 text-lg max-w-xl mx-auto font-sans leading-relaxed">
+            Follow these 3 easy steps to earn and redeem your gift card.
+        </p>
+    </div>
+
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between gap-12 text-left">
+        <!-- Step 1 -->
+        <div class="flex items-center md:w-1/3 gap-6">
+            <div class="text-indigo-600 font-serif font-bold text-8xl leading-none select-none">1</div>
+            <div>
+                <h3 class="text-2xl font-semibold mb-2 font-sans">Spend $500 Or More</h3>
+                <p class="text-gray-700 font-sans leading-relaxed max-w-sm">
+                    Purchase original artworks between July 3 – 16 to earn a Saatchi Art gift card of up to $300.
+                </p>
+            </div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="flex items-center md:w-1/3 gap-6">
+            <div class="text-indigo-600 font-serif font-bold text-8xl leading-none select-none">2</div>
+            <div>
+                <h3 class="text-2xl font-semibold mb-2 font-sans">Receive Your Gift Card</h3>
+                <p class="text-gray-700 font-sans leading-relaxed max-w-sm">
+                    Receive your Saatchi Art gift card via email on August 1, based on your purchase amount.
+                </p>
+            </div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="flex items-center md:w-1/3 gap-6">
+            <div class="text-indigo-600 font-serif font-bold text-8xl leading-none select-none">3</div>
+            <div>
+                <h3 class="text-2xl font-semibold mb-2 font-sans">Redeem Your Gift Card</h3>
+                <p class="text-gray-700 font-sans leading-relaxed max-w-sm">
+                    Use your gift card towards any Saatchi Art purchase before December 31, 2025.*
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+@model List<ArtGalleryManagementSystem.Models.Artwork>
+
+
+<section class="bg-gray-50 py-16 px-6">
+    <!-- 🎨 Text & Buttons -->
+    <div class="max-w-4xl mx-auto text-center mb-12">
+        <h2 class="text-3xl font-semibold text-gray-800 mb-4">
+            All Original Artwork Purchases Qualify For The Promotion
+        </h2>
+        <p class="text-gray-600 text-lg mb-8 leading-relaxed">
+            You can shop across collections and categories on the entire gallery to reach your reward tier.
+            Browse these shop-by-price collections, especially curated to help you get started.
+        </p>
+
+        <div class="flex flex-col sm:flex-row justify-center gap-6 text-center font-semibold text-indigo-700">
+            <div>
+                Curators’ Picks <span class="text-2xl">$500</span><br />
+                <a asp-controller="AllArtWorks" asp-action="Index" asp-route-price="500"
+                   class="mt-2 inline-block px-4 py-1 border border-indigo-700 rounded hover:bg-indigo-700 hover:text-white transition">
+                    SHOP THE COLLECTION
+                </a>
+            </div>
+            <div>
+                Bestsellers <span class="text-2xl">$1,200</span><br />
+                <a asp-controller="AllArtWorks" asp-action="Index" asp-route-price="1200"
+                   class="mt-2 inline-block px-4 py-1 border border-indigo-700 rounded hover:bg-indigo-700 hover:text-white transition">
+                    SHOP THE COLLECTION
+                </a>
+            </div>
+            <div>
+                Investment Pieces <span class="text-2xl">$2,000+</span><br />
+                <a asp-controller="AllArtWorks" asp-action="Index" asp-route-price="2000"
+                   class="mt-2 inline-block px-4 py-1 border border-indigo-700 rounded hover:bg-indigo-700 hover:text-white transition">
+                    SHOP THE COLLECTION
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 🎨 Artwork Cards (from DB) -->
+    <div class="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 mb-10">
+        @if (Model != null && Model.Any())
+        {
+            foreach (var art in Model.OrderByDescending(a => a.CreatedAt).Take(3))
+            {
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition">
+                    <img src="~/images/@art.ImageUrl_1" alt="@art.Title" class="w-full h-64 object-cover" />
+                    <div class="p-4">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-1">@art.Title</h3>
+                        <p class="text-indigo-600 font-medium mb-1">@art.ArtistName</p>
+                        <p class="text-sm text-gray-600 mb-2">@art.CreatedAt.ToString("MMMM dd, yyyy")</p>
+                        <p class="text-gray-600 text-sm mb-4 line-clamp-3">@art.Description</p>
+                        <p class="text-lg font-semibold">$@art.Price.ToString("0.00")</p>
+                    </div>
+                </div>
+            }
+        }
+        else
+        {
+            <p class="text-center text-gray-500 col-span-3">No artworks available.</p>
+        }
+    </div>
+
+    <!-- ➕ Add Artwork Button -->
+    <div class="text-center">
+        <a href="#" class="inline-block px-6 py-3 bg-indigo-600 text-white rounded-full font-semibold shadow-md hover:bg-indigo-700 transition">
+            ➕ Add Artwork
+        </a>
+    </div>
+</section>
+<!-- 📝 Terms and Conditions Section -->
+<section class="px-6 pt-[30vh] pb-16 bg-white text-center">
+    <p class="text-sm text-gray-600 italic mb-4">
+        Terms Apply, Credits issued 8/1/2025
+    </p>
+
+    <p class="text-xs text-gray-500 max-w-4xl mx-auto leading-relaxed">
+        ***Promotional offer valid from <strong>7/3/2025 12:01 am PT</strong> through <strong>7/16/2025 11:59 pm PT</strong>.
+        Earn <strong>$50</strong> site credit when you spend <strong>$500–$1,199</strong>.
+        Earn <strong>$150</strong> site credit when you spend <strong>$1,200–$1,999</strong>.
+        Earn <strong>$300</strong> site credit when you spend <strong>$2,000 or more</strong>.
+
+        Qualifying order value is based on purchases in US dollars, net of discounts, not including taxes, customs & duties,
+        marketing site credits, or purchases of gift cards during the promotional period. Credits will not be awarded
+        for returned artworks. Credits may be delayed for purchases with return requests created but returns not received.
+
+        Maximum credits issued not to exceed <strong>$300 USD</strong>. Credits issued via email on <strong>8/1/2025</strong>
+        as a digital gift card. The unique gift card code will expire <strong>12/31/2025</strong>, and may be split between
+        multiple orders. The code does not apply to gift cards or shipping. Returned items originally purchased with the
+        use of a code will result in the reactivation of the code, which will be valid through <strong>12/31/2025</strong>.
+    </p>
+</section>

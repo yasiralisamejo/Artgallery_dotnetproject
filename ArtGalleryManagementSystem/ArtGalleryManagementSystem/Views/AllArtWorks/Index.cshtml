@@ -1,0 +1,310 @@
+﻿@* @model (List<Artwork> artworks, List<Category> categories) *@
+@model ArtGalleryManagementSystem.Models.GalleryViewModel // ✅ correct 
+
+
+
+     
+@functions {
+    string GetCategoryImage(string name)
+    {
+        var lower = name.ToLower().Trim();
+
+        return lower switch
+        {
+            "painting" => "painting.jpg",
+            "sculpture" => "sculpture.jpg",
+            "photography" => "photography.jpg",
+            "calligraphy" => "calligraphy.jpg",
+            "drawing (animals)" or "drawinganimals" => "drawingAnimals.jpg",
+            _ => "default.jpg"
+        };
+    }
+
+   
+}
+
+<div class="grid grid-cols-5 gap-6 px-6 mb-10 mt-5">
+    @for (int i = 0; i < Model.Categories.Count && i < 5; i++)
+    {
+        var category = Model.Categories[i];
+        var imageFile = GetCategoryImage(category.Name);
+        <a asp-controller="AllArtWorks" asp-action="@category.Name" 
+           class="group bg-white border rounded-xl shadow hover:shadow-lg transition overflow-hidden text-center">
+            <img src="~/images/@imageFile"
+                 class="w-full h-32 object-cover"
+                 alt="@category.Name" />
+            <div class="p-2">
+                <span class="text-gray-800 font-medium group-hover:text-indigo-600">
+                    @category.Name
+                </span>
+            </div>
+        </a>
+    }
+</div>
+
+
+
+
+
+
+
+
+@using System.Linq
+@* @model (List<ArtGalleryManagementSystem.Models.Artwork>, List<ArtGalleryManagementSystem.Models.Category>) *@
+
+<!-- Alpine.js -->
+<script src="https://unpkg.com/alpinejs" defer></script>
+
+<section class="max-w-7xl mx-auto px-4 py-12 grid grid-cols-1 md:grid-cols-4 gap-6">
+
+    <!-- 🔹 LEFT: Filters Sidebar -->
+    <div class="md:col-span-1 space-y-4 bg-white p-4 border rounded-xl h-fit">
+
+        <!-- Category Filter -->
+        <div x-data="{ open: false }" class="border rounded-lg shadow-md bg-white w-64">
+            <!-- 🔻 Dropdown Button -->
+            <button @@click ="open = !open"
+                    class="w-full flex justify-between items-center px-4 py-3 text-gray-800 font-semibold hover:bg-gray-100 transition-all">
+                <span>🎨 Category</span>
+                <svg :class="{ 'rotate-180': open }"
+                     class="w-5 h-5 transform transition-transform duration-200"
+                     fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                          d="M19 9l-7 7-7-7" />
+                </svg>
+            </button>
+
+            <!-- 🔽 Dropdown Items -->
+            <div x-show="open" x-cloak class="px-4 py-2 max-h-64 overflow-y-auto divide-y divide-gray-100">
+                <a asp-controller="AllArtworks" asp-action="Photography"
+                   class="block py-2 text-sm text-gray-700 hover:bg-indigo-100 rounded-md transition-all duration-150">
+                    📸 Photography
+                </a>
+                <a asp-controller="AllArtworks" asp-action="Sculpture"
+                   class="block py-2 text-sm text-gray-700 hover:bg-indigo-100 rounded-md transition-all duration-150">
+                    🗿 Sculpture
+                </a>
+                <a asp-controller="AllArtworks" asp-action="Paintings"
+                   class="block py-2 text-sm text-gray-700 hover:bg-indigo-100 rounded-md transition-all duration-150">
+                    🖼️ Paintings
+                </a>
+                <a asp-controller="AllArtworks" asp-action="OilPaintings"
+                   class="block py-2 text-sm text-gray-700 hover:bg-indigo-100 rounded-md transition-all duration-150">
+                    🛢️ Oil Paintings
+                </a>
+                <a asp-controller="AllArtworks" asp-action="ModernArt"
+                   class="block py-2 text-sm text-gray-700 hover:bg-indigo-100 rounded-md transition-all duration-150">
+                    🧩 Modern Art
+                </a>
+                <a asp-controller="AllArtworks" asp-action="Calligraphy"
+                   class="block py-2 text-sm text-gray-700 hover:bg-indigo-100 rounded-md transition-all duration-150">
+                    ✒️ Calligraphy
+                </a>
+            </div>
+        </div>
+
+
+        <!-- Style Filter -->
+        <div x-data="{ open: false }" class="border rounded-lg shadow-md bg-white">
+            <button @@click="open = !open" class="w-full flex justify-between items-center px-4 py-3 text-gray-800 font-semibold hover:bg-gray-100">
+                🎨 Style
+                <svg :class="{ 'rotate-180': open }" class="w-5 h-5 transform transition-transform" fill="none" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                </svg>
+            </button>
+            <div x-show="open" x-cloak class="px-4 py-2 space-y-2 text-sm">
+                <a href="/AllArtworks/Style/Abstract" class="block hover:text-indigo-600">🌀 Abstract</a>
+                <a href="/AllArtworks/Style/FineArt" class="block hover:text-indigo-600">🖼️ Fine Art</a>
+                <a href="/AllArtworks/Style/Figurative" class="block hover:text-indigo-600">👤 Figurative</a>
+                <a href="/AllArtworks/Style/Expressionism" class="block hover:text-indigo-600">🔥 Expressionism</a>
+                <a href="/AllArtworks/Style/Modern" class="block hover:text-indigo-600">🎯 Modern</a>
+            </div>
+        </div>
+
+
+        <div x-data="{ open: false }" class="border rounded-lg shadow-md bg-white">
+            <button @@click="open = !open" class="w-full flex justify-between items-center px-4 py-3 text-gray-800 font-semibold hover:bg-gray-100">
+                💰 Price
+                <svg :class="{ 'rotate-180': open }" class="w-5 h-5 transform transition-transform" fill="none" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                </svg>
+            </button>
+            <div x-show="open" x-cloak class="px-4 py-2 space-y-2 text-sm">
+                <form method="get" asp-action="Index" class="space-y-2">
+                    <button type="submit" name="priceRange" value="0-500" class="block w-full text-left hover:text-indigo-600">Under PKR 500</button>
+                    <button type="submit" name="priceRange" value="500-1000" class="block w-full text-left hover:text-indigo-600">PKR 500 - 1,000</button>
+                    <button type="submit" name="priceRange" value="1000-2000" class="block w-full text-left hover:text-indigo-600">PKR 1,000 - 2,000</button>
+                    <button type="submit" name="priceRange" value="2000-5000" class="block w-full text-left hover:text-indigo-600">PKR 2,000 - 5,000</button>
+                    <button type="submit" name="priceRange" value="5000-10000" class="block w-full text-left hover:text-indigo-600">PKR 5,000 - 10,000</button>
+                    <button type="submit" name="priceRange" value="10000-999999" class="block w-full text-left hover:text-indigo-600">Over PKR 10,000</button>
+                </form>
+            </div>
+        </div>
+
+
+        <!-- Featured Artist Filter -->
+        <div x-data="{ open: false }" class="border rounded-lg shadow-md bg-white">
+            <button @@click="open = !open" class="w-full flex justify-between items-center px-4 py-3 text-gray-800 font-semibold hover:bg-gray-100">
+                🎨 Featured Artist
+                <svg :class="{ 'rotate-180': open }" class="w-5 h-5 transform transition-transform" fill="none" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                </svg>
+            </button>
+            <div x-show="open" x-cloak class="px-4 py-2 space-y-2 text-sm">
+                <a href="/AllArtworks/FeaturedArtist/Saatchi" class="block hover:text-indigo-600">Saatchi Art Catalog</a>
+                <a href="/AllArtworks/FeaturedArtist/OtherFair" class="block hover:text-indigo-600">The Other Art Fair</a>
+                <a href="/AllArtworks/FeaturedArtist/Watch" class="block hover:text-indigo-600">One To Watch</a>
+                <a href="/AllArtworks/FeaturedArtist/Invest" class="block hover:text-indigo-600">Invest In Art</a>
+            </div>
+        </div>
+
+
+ </div>
+
+
+
+
+    <!-- 🔸 RIGHT: Artworks Cards -->
+    <div class="md:col-span-3 grid grid-cols-1 md:grid-cols-2 gap-6">
+        @foreach (var artwork in Model.Artworks)
+        {
+            <div class="bg-white rounded-xl shadow hover:shadow-md transition overflow-hidden">
+                <div class="relative">
+                    <img id="main-img-@artwork.Id" src="@artwork.ImageUrl_1" alt="@artwork.Title"
+                         class="w-full h-72 object-cover transition duration-300" />
+
+                    @if (!string.IsNullOrEmpty(artwork.ImageUrl_2) || !string.IsNullOrEmpty(artwork.ImageUrl_3))
+                    {
+                        <div class="flex justify-center mt-2 space-x-2 pb-2">
+                            <button class="w-3 h-3 rounded-full bg-gray-400 hover:bg-indigo-600"
+                                    onclick="document.getElementById('main-img-@artwork.Id').src='@artwork.ImageUrl_1'"></button>
+                            @if (!string.IsNullOrEmpty(artwork.ImageUrl_2))
+                            {
+                                <button class="w-3 h-3 rounded-full bg-gray-400 hover:bg-indigo-600"
+                                        onclick="document.getElementById('main-img-@artwork.Id').src='@artwork.ImageUrl_2'"></button>
+                            }
+                            @if (!string.IsNullOrEmpty(artwork.ImageUrl_3))
+                            {
+                                <button class="w-3 h-3 rounded-full bg-gray-400 hover:bg-indigo-600"
+                                        onclick="document.getElementById('main-img-@artwork.Id').src='@artwork.ImageUrl_3'"></button>
+                            }
+                        </div>
+                    }
+                </div>
+                <div class="p-4">
+                    <p class="text-indigo-600 font-semibold text-lg">PKR @artwork.Price.ToString("N0")</p>
+                    <h3 class="text-xl font-bold text-gray-800 mt-1">@artwork.Title</h3>
+                    <p class="text-gray-600">@artwork.ArtistName, @artwork.Category?.Name</p>
+           
+                    <p class="text-sm text-gray-400">@artwork.Description</p>
+
+                    <!-- 🔵 Buttons -->
+                    <div class="mt-4 flex justify-between">
+                        <form asp-controller="Cart" asp-action="AddToCart" asp-route-id="@artwork.Id" method="post">
+                            <button type="submit"
+                                    class="px-4 py-2 bg-indigo-600 text-white rounded-lg hover:bg-indigo-700 transition">
+                                Add to Cart
+                            </button>
+                        </form>
+
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+
+
+
+    <!-- Summary Text -->
+    <div id="summaryText" class="text-sm text-gray-600 mb-4"></div>
+
+    <!-- Pagination -->
+    <div id="pagination" class="flex justify-center items-center mt-4 gap-2 flex-wrap"></div>
+
+    <script>
+                   document.addEventListener("DOMContentLoaded", function () {
+                const artworks = document.querySelectorAll(".artwork-card");
+                const pageSize = 50;
+                const totalItems = artworks.length;
+                const totalPages = Math.ceil(totalItems / pageSize);
+
+                const paginationContainer = document.getElementById("pagination");
+                const summaryText = document.getElementById("summaryText");
+
+                if (totalItems <= pageSize) {
+                    // Hide pagination and summary if less than or equal to 50 items
+                    if (paginationContainer) paginationContainer.style.display = "none";
+                    if (summaryText) summaryText.style.display = "none";
+                    return;
+                }
+
+                let currentPage = 1;
+
+                function renderPage(page) {
+                    artworks.forEach((item, index) => {
+                        item.style.display = (index >= (page - 1) * pageSize && index < page * pageSize) ? "" : "none";
+                    });
+
+                    // Update summary text
+                    if (summaryText) {
+                        const start = (page - 1) * pageSize + 1;
+                        const end = Math.min(page * pageSize, totalItems);
+                        summaryText.textContent = `${start} - ${end} of ${totalItems} Artworks`;
+                    }
+
+                    // Update pagination buttons
+                    if (paginationContainer) {
+                        paginationContainer.innerHTML = "";
+
+                        const maxButtons = 5;
+                        let startPage = Math.max(1, currentPage - 2);
+                        let endPage = Math.min(totalPages, startPage + maxButtons - 1);
+
+                        if (endPage - startPage < maxButtons - 1) {
+                            startPage = Math.max(1, endPage - maxButtons + 1);
+                        }
+
+                        if (currentPage > 1) {
+                            const prevBtn = document.createElement("button");
+                            prevBtn.textContent = "Prev";
+                            prevBtn.className = "px-2 py-1 mx-1 bg-gray-200 hover:bg-gray-300 rounded";
+                            prevBtn.onclick = () => {
+                                currentPage--;
+                                renderPage(currentPage);
+                            };
+                            paginationContainer.appendChild(prevBtn);
+                        }
+
+                        for (let i = startPage; i <= endPage; i++) {
+                            const btn = document.createElement("button");
+                            btn.textContent = i;
+                            btn.className = `px-3 py-1 mx-1 rounded ${i === currentPage ? "bg-indigo-600 text-white" : "bg-gray-200 hover:bg-gray-300"}`;
+                            btn.onclick = () => {
+                                currentPage = i;
+                                renderPage(currentPage);
+                            };
+                            paginationContainer.appendChild(btn);
+                        }
+
+                        if (currentPage < totalPages) {
+                            const nextBtn = document.createElement("button");
+                            nextBtn.textContent = "Next";
+                            nextBtn.className = "px-2 py-1 mx-1 bg-gray-200 hover:bg-gray-300 rounded";
+                            nextBtn.onclick = () => {
+                                currentPage++;
+                                renderPage(currentPage);
+                            };
+                            paginationContainer.appendChild(nextBtn);
+                        }
+                    }
+                }
+
+                renderPage(currentPage);
+            });
+
+    </script>
+
+   
+
+
+

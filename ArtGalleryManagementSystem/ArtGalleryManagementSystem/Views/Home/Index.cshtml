@@ -1,0 +1,435 @@
+﻿@model HomeViewModel
+@{
+    ViewData["Title"] = "Home";
+}
+<style>
+    .bg-slider {
+        background-size: cover;
+        background-position: center;
+        transition: background-image 1s ease-in-out;
+    }
+
+    .fade {
+        transition: opacity 1s ease-in-out;
+    }
+</style>
+
+<!-- 🔵 Hero Section -->
+<section id="hero-section"
+         class="bg-slider h-screen w-full flex items-center justify-center relative text-white text-center"
+         style="background-image: url('/images/slider1.jpg');">
+
+    <!-- Dark overlay -->
+    <div class="absolute inset-0 bg-black bg-opacity-50 z-10"></div>
+
+    <!-- Hero content -->
+    <div id="hero-content" class="z-20 fade opacity-100">
+        <h1 id="hero-title" class="text-4xl md:text-6xl font-bold mb-4">New This Week</h1>
+        <p id="hero-subtitle" class="text-xl md:text-2xl">Discover new art our curators love every week</p>
+    </div>
+
+    <!-- Slider Script -->
+    <script>
+        const images = ['/images/slider1.jpg', '/images/slider2.jpg', '/images/slider3.jpg'];
+        const titles = ["New This Week", "Discover Art You Love", "Get Recommendations"];
+        const subtitles = [
+            "Discover new art our curators love every week",
+            "Browse collections updated daily",
+            "Work with an art advisor to find your perfect artwork"
+        ];
+
+        let current = 0;
+        const hero = document.getElementById('hero-section');
+        const heroContent = document.getElementById('hero-content');
+        const heroTitle = document.getElementById('hero-title');
+        const heroSubtitle = document.getElementById('hero-subtitle');
+
+        function changeSlide() {
+            heroContent.style.opacity = '0';
+            setTimeout(() => {
+                hero.style.backgroundImage = `url('${images[current]}')`;
+                heroTitle.textContent = titles[current];
+                heroSubtitle.textContent = subtitles[current];
+                heroContent.style.opacity = '1';
+                current = (current + 1) % images.length;
+            }, 1000);
+        }
+
+        setInterval(changeSlide, 5000);
+    </script>
+</section>
+
+<!-- 🟣 Start Exploring Button (half overlapping both sections) -->
+<div class="relative z-30 flex justify-center">
+    <a href="#explore-gallery"
+       class="absolute -top-6 bg-indigo-600 hover:bg-indigo-700 text-white font-semibold px-6 py-3 rounded-full shadow-lg transition-all duration-300 transform hover:scale-105">
+        🚀 Start Exploring
+    </a>
+</div>
+
+<!-- 🟢 Category Filter Section -->
+<section id="explore-gallery" class="bg-gray-50 pt-16 pb-12 px-4">
+
+    @functions {
+        string ToActionName(string name)
+        {
+            return name.Replace(" ", "").Replace("(", "").Replace(")", "").Replace("&", "").ToLowerInvariant();
+        }
+    }
+
+    <!-- Category Filter Buttons -->
+    <div class="flex flex-wrap justify-center gap-3 mb-8">
+        @foreach (var cat in Model.Categories)
+        {
+            var actionName = ToActionName(cat.Name);
+
+            <a asp-controller="AllArtWorks"
+               asp-action="@actionName"
+               class="px-4 py-2 rounded-full text-white font-medium
+                          @(Model.SelectedCategoryId == cat.Id ? "bg-blue-700" : "bg-blue-500 hover:bg-blue-600")">
+                @cat.Name
+            </a>
+        }
+    </div>
+
+</section>
+
+
+
+<!-- 🌟 Discover Section -->
+<section class="bg-white py-20 px-6">
+    <!-- Main Heading -->
+    <div class="text-center mb-12">
+        <h2 class="text-4xl md:text-4xl font-extrabold text-gray-800 leading-tight">
+            Discover Art You Love From the World's<br />
+            Leading Online Art Gallery
+        </h2>
+        
+
+        
+    </div>
+
+    <!-- Grid of 3 Image Cards -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-10 max-w-6xl mx-auto">
+
+        <!-- Card 1 -->
+        <div class="text-center">
+            <img src="/images/discover.jpg" alt="Sculpture" class="w-full h-72 object-cover rounded-lg shadow-md mb-5">
+            <h4 class="text-xl font-semibold text-gray-800">Sculpture, Today</h4>
+            <a asp-controller="AllArtworks" asp-action="sculpture"
+               class="text-lg text-indigo-600 hover:underline mt-2 block font-medium">
+                Discover the Exhibition
+            </a>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="text-center">
+            <img src="/images/discover2.jpg" alt="Summer 2025" class="w-full h-72 object-cover rounded-lg shadow-md mb-5">
+            <h4 class="text-xl font-semibold text-gray-800">Summer 2025 Collections</h4>
+           <a asp-controller="AllArtworks" asp-action="Summer"
+               class="text-lg text-indigo-600 hover:underline mt-2 block font-medium">
+                Explore the Best Art of the Season
+           </a>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="text-center">
+            <img src="/images/discover3.jpg" alt="Art Fair" class="w-full h-72 object-cover rounded-lg shadow-md mb-5">
+            <h4 class="text-xl font-semibold text-gray-800">The Other Art Fair Returns Soon</h4>
+            <a asp-controller="AllArtworks" asp-action="Index"
+               class="text-lg text-indigo-600 hover:underline mt-2 block font-medium">
+                Find a Fair Near You
+            </a>
+        </div>
+
+    </div>
+</section>
+
+
+
+<!-- 🌟 Collect More Section -->
+<section class="py-20 px-6 bg-gray-100">
+    <div class="max-w-4xl mx-auto">
+        <div class="group bg-indigo-50 hover:bg-indigo-100 transition-all duration-500 p-10 rounded-xl shadow-md text-center">
+
+            <!-- Title -->
+            <h2 class="text-3xl font-bold text-indigo-800 mb-3 transition-all duration-300 group-hover:text-indigo-900">
+                Collect More, Earn More
+            </h2>
+
+            <!-- Subtitle -->
+            <p class="text-lg text-gray-700 mb-6 transition-all duration-300 group-hover:text-gray-800">
+                Spend $500 or more on original art and receive up to $300 in Saatchi Art credit.
+            </p>
+
+            <!-- Button -->
+            <a asp-controller="AllArtworks" asp-action="Index"
+               class="inline-block px-6 py-3 bg-indigo-600 text-white font-semibold rounded-full shadow-md transition-all duration-300
+                      group-hover:bg-indigo-700 hover:scale-105">
+                Learn More
+            </a>
+        </div>
+    </div>
+</section>
+
+<section class="bg-white py-20 px-6">
+    <div class="max-w-7xl mx-auto relative">
+        <h2 class="text-4xl font-bold text-gray-800 mb-10">🎨 Featured Collections</h2>
+
+        <!-- Arrows -->
+        <button id="prevBtn"
+                class="absolute left-0 top-1/2 transform -translate-y-1/2 bg-white hover:bg-gray-200 rounded-full shadow px-3 py-2 z-10 hidden">
+            ⬅️
+        </button>
+        <button id="nextBtn"
+                class="absolute right-0 top-1/2 transform -translate-y-1/2 bg-white hover:bg-gray-200 rounded-full shadow px-3 py-2 z-10">
+            ➡️
+        </button>
+
+        <!-- Card Container -->
+        <div id="cardContainer" class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <!-- Each card -->
+            <div class="featured-card hidden">
+                <img src="/images/featured1.jpg"
+                     class="w-Medium h-[100px] object-cover rounded-xl shadow mb-3">
+                <h4 class="text-xl font-bold text-gray-800">Chief Curator Picks</h4>
+                <p class="text-gray-600">Summer 2025 — Must-have artworks</p>
+                <a asp-controller="AllArtworks" asp-action="Index"
+               class="text-lg text-indigo-600 hover:underline mt-2 block font-medium">Shop the Collection</a>
+            </div>
+
+            <div class="featured-card hidden">
+                <img src="/images/featured2.jpg"
+                     class="w-full h-[200px] object-cover rounded-xl shadow mb-3">
+                <h4 class="text-xl font-bold text-gray-800">Garden Sculptures</h4>
+                <p class="text-gray-600">Create your sculpture garden</p>
+                <a asp-controller="AllArtworks" asp-action="Index"
+                   class="text-lg text-indigo-600 hover:underline mt-2 block font-medium">Shop the Collection</a>
+            </div>
+
+            <div class="featured-card hidden">
+                <img src="/images/featured3.jpg"
+                     class="w-full h-[380px] object-cover rounded-xl shadow mb-3">
+                <h4 class="text-xl font-bold text-gray-800">Pop Culture as Fine Art</h4>
+                <p class="text-gray-600">Bold modern expressions</p>
+                <a asp-controller="AllArtworks" asp-action="Index"
+                   class="text-lg text-indigo-600 hover:underline mt-2 block font-medium">Shop the Collection</a>
+            </div>
+
+            <div class="featured-card hidden">
+                <img src="/images/featured4.jpg"
+                     class="w-full h-[380px] object-cover rounded-xl shadow mb-3">
+                <h4 class="text-xl font-bold text-gray-800">Powerful Portraits</h4>
+                <p class="text-gray-600">Vibrant human emotion</p>
+                <a asp-controller="AllArtworks" asp-action="index"
+                   class="text-lg text-indigo-600 hover:underline mt-2 block font-medium">Shop the Collection</a>
+            </div>
+
+            <div class="featured-card hidden">
+                <img src="/images/featured5.jpg"
+                     class="w-full h-[380px] object-cover rounded-xl shadow mb-3">
+                <h4 class="text-xl font-bold text-gray-800">Vibrant Landscapes</h4>
+                <p class="text-gray-600">Bring nature indoors</p>
+                <a asp-controller="AllArtworks" asp-action="Index"
+                   class="text-lg text-indigo-600 hover:underline mt-2 block font-medium">Shop the Collection</a>
+            </div>
+
+            <div class="featured-card hidden">
+                <img src="/images/featured6.jpg"
+                     class="w-full h-[380px] object-cover rounded-xl shadow mb-3">
+                <h4 class="text-xl font-bold text-gray-800">Affordable Photography</h4>
+                <p class="text-gray-600">See the world through a lens</p>
+                <a asp-controller="AllArtworks" asp-action="Index"
+                   class="text-lg text-indigo-600 hover:underline mt-2 block font-medium">Shop the Collection</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+        const cards = document.querySelectorAll(".featured-card");
+        const prevBtn = document.getElementById("prevBtn");
+        const nextBtn = document.getElementById("nextBtn");
+
+        let currentIndex = 0;
+        const cardsPerPage = 2;
+
+        function showCards() {
+            cards.forEach(card => card.classList.add("hidden"));
+
+            const visibleCards = cards.length - currentIndex >= 2 ? 2 : 1;
+
+            for (let i = 0; i < visibleCards; i++) {
+                if (cards[currentIndex + i]) {
+                    cards[currentIndex + i].classList.remove("hidden");
+                }
+            }
+
+            // Hide prev if at start
+            prevBtn.classList.toggle("hidden", currentIndex === 0);
+
+            // Hide next if at end
+            nextBtn.classList.toggle("hidden", currentIndex + cardsPerPage >= cards.length);
+        }
+
+        prevBtn.addEventListener("click", () => {
+            if (currentIndex >= cardsPerPage) {
+                currentIndex -= cardsPerPage;
+                showCards();
+            }
+        });
+
+        nextBtn.addEventListener("click", () => {
+            if (currentIndex + cardsPerPage < cards.length) {
+                currentIndex += cardsPerPage;
+                showCards();
+            }
+        });
+
+        showCards();
+    });
+</script>
+
+<!-- 🛒 Shop by Category -->
+<section class="bg-white py-12 px-4">
+    <div class="max-w-7xl mx-auto text-center">
+        <!-- Heading -->
+        <h2 class="text-3xl font-bold text-gray-800 mb-6">Shop by Category</h2>
+
+        <!-- Button Row -->
+        <div class="flex flex-wrap justify-center items-center gap-4">
+            <!-- Paintings -->
+            <a asp-controller="AllArtWorks" asp-action="Painting" 
+               class="px-6 py-3 bg-indigo-600 text-white rounded-full font-medium hover:bg-indigo-700 transition-all duration-300">
+                Paintings
+            </a>
+
+            <!-- Photography -->
+            <a asp-controller="AllArtWorks" asp-action="Photography"
+               class="px-6 py-3 bg-indigo-600 text-white rounded-full font-medium hover:bg-indigo-700 transition-all duration-300">
+                Photography
+            </a>
+
+            <!-- Fine Art Prints -->
+            <a asp-controller="AllArtWorks" asp-action="Prints"
+               class="px-6 py-3 bg-indigo-600 text-white rounded-full font-medium hover:bg-indigo-700 transition-all duration-300">
+                Fine Art Prints
+            </a>
+
+            <!-- Sculpture -->
+            <a asp-controller="AllArtWorks" asp-action="Sculpture" 
+               class="px-6 py-3 bg-indigo-600 text-white rounded-full font-medium hover:bg-indigo-700 transition-all duration-300">
+                Sculpture
+            </a>
+        </div>
+    </div>
+</section>
+
+
+<!-- Rebecca Wilson Section -->
+<section class="bg-gray-100 py-16 px-6">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center md:items-start gap-10">
+        <!-- Left: Image -->
+        <div class="md:w-1/2">
+            <img src="/images/rebecca.jpg" alt="Rebecca Wilson" class="rounded-xl shadow-lg w-full h-auto object-cover">
+        </div>
+
+        <!-- Right: Text -->
+        <div class="md:w-1/2">
+            <h2 class="text-3xl font-bold text-gray-800 mb-4">Find Art You Love</h2>
+
+            <p class="text-lg text-gray-700 mb-6 leading-relaxed">
+                “At  Art Gallery, we make it our mission to help you discover and buy from the best emerging artists around the world. Whether you’re looking to discover a new artist, add a statement piece to your home, or commemorate an important life event, Saatchi Art is your portal to thousands of original works by today’s top artists.”
+            </p>
+
+            <!-- Signature -->
+            <p class="text-2xl mb-2" style="font-family: 'Great Vibes', cursive;">
+                Rebecca Wilson
+            </p>
+
+            <p class="text-sm text-gray-600 mb-4">Chief Curator & VP, Art Advisory</p>
+
+            <!-- Link -->
+            <a href="#" class="inline-block bg-indigo-600 text-white px-6 py-2 rounded-full font-medium hover:bg-indigo-700 transition">
+                WORK WITH AN ART ADVISOR →
+            </a>
+        </div>
+    </div>
+</section>
+
+
+
+<section class="bg-white py-16 px-4">
+    <div class="max-w-7xl mx-auto">
+        <!-- Section Header -->
+        <div class="flex justify-between items-center mb-10">
+            <h1 class="text-4xl font-bold text-gray-800">More to Explore</h1>
+            <a asp-controller ="AllArtworks" asp-action="Index"
+               class="inline-block bg-indigo-600 hover:bg-indigo-700 text-white px-5 py-2 rounded-full text-sm font-medium shadow transition">
+                View All →
+            </a>
+        </div>
+
+        <!-- Grid of 3 Cards -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Card 1 -->
+            <div class="bg-gray-50 rounded-lg shadow hover:shadow-md transition overflow-hidden">
+                <img src="/images/explore2.jpg" alt="How to Buy Art" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">How to Buy Art You Love</h3>
+                    <p class="text-sm text-gray-600 mb-4">Learn how to find meaningful artwork.</p>
+                    <a asp-controller="AllArtworks" asp-action="Index"
+                       class="bg-indigo-600 hover:bg-indigo-700 text-white px-4 py-2 rounded-full text-sm shadow transition">
+                        View More →
+                    </a>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="bg-gray-50 rounded-lg shadow hover:shadow-md transition overflow-hidden">
+                <img src="/images/explore3.jpg" alt="Collector Stories" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">Collector Stories</h3>
+                    <p class="text-sm text-gray-600 mb-4">Real stories from global art collectors.</p>
+                    <a asp-controller="AllArtworks" asp-action="Index"
+                       class="bg-indigo-600 hover:bg-indigo-700 text-white px-4 py-2 rounded-full text-sm shadow transition">
+                        Learn More →
+                    </a>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="bg-gray-50 rounded-lg shadow hover:shadow-md transition overflow-hidden">
+                <img src="/images/explore4.jpg" alt="Art for Your Style" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">Art for Your Style</h3>
+                    <p class="text-sm text-gray-600 mb-4">Match art with your personal taste.</p>
+                    <a asp-controller="AllArtworks" asp-action="Index"
+                       class="bg-indigo-600 hover:bg-indigo-700 text-white px-4 py-2 rounded-full text-sm shadow transition">
+                        Explore →
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Invisible spacer to prevent overlap with footer -->
+<div class="h-20 w-full"></div>
+
+<!-- 🔝 Scroll to Top Button -->
+<div x-data="{ show: false }"
+     x-init="window.addEventListener('scroll', () => { show = window.scrollY > 300 })"
+     x-show="show"
+     x-cloak
+     class="fixed bottom-6 right-6 z-40">
+
+    <button @@click ="window.scrollTo({ top: 0, behavior: 'smooth' })"
+            class="fixed bottom-16 right-6 z-40 bg-indigo-600 text-white p-3 rounded-full shadow-lg hover:bg-indigo-700 transition duration-300">
+        ↑
+    </button>
+</div>
+
+<!-- Alpine.js CDN (include only if not in _Layout.cshtml already) -->
+<script src="https://unpkg.com/alpinejs" defer></script>

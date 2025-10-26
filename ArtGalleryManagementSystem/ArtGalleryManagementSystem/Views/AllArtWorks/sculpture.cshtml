@@ -1,0 +1,124 @@
+﻿<!-- Alpine.js for toggling -->
+<script src="https://unpkg.com/alpinejs" defer></script>
+<section class="w-full bg-black">
+    <div class="relative w-full overflow-hidden" style="height: 70vh;">
+        <img src="/images/hands-7631145_1280.jpg"
+             alt="Modern Sculpture"
+             class="absolute inset-0 w-full h-full object-cover" />
+
+        <!-- Overlay Text -->
+        <div class="absolute inset-0 bg-black/30 flex flex-col items-center justify-center text-center px-4">
+            <h2 class="text-2xl md:text-4xl font-light text-white">
+                <span class="bg-blue-600 text-white px-2 py-0.5 rounded font-semibold">Sculpture</span>
+                <span class="text-white ml-2">Today</span>
+            </h2>
+            <p class="text-sm md:text-lg text-white font-light mt-1">Form in Flux</p>
+        </div>
+    </div>
+</section>
+
+
+
+
+<!-- 🔹 TEXT SECTION -->
+<section class="bg-gray-100 px-4 py-10" x-data="{ showMore: false }">
+    <div class="max-w-4xl mx-auto">
+        <div class="bg-white shadow-md rounded-lg p-6 md:p-8">
+            <!-- Always visible paragraph -->
+            <p class="text-gray-700 text-base md:text-lg leading-relaxed mb-4">
+                For many, sculpture brings to mind classical forms. Greek gods and biblical figures carved from marble
+                signify the medium’s place as statuesque. But this perception freezes it in the past, relegating it to
+                the halls of museums and pages of art history books. In truth, sculpture’s evolution is one of continuous
+                reinvention.
+            </p>
+
+            <!-- Read More hidden section -->
+            <div x-show="showMore" x-collapse>
+                <p class="text-gray-700 text-base md:text-lg leading-relaxed mt-2">
+                    When modernists broke away from strict representation in the late 19th century, they laid the groundwork for a medium unfixed. Auguste Rodin gave us emotion, Constantin Brâncuși gave us reduction, and today’s emerging artists embrace the abstract, conceptual, and organic—seemingly at odds with tradition, but ultimately building upon it.
+                </p>
+                <p class="text-gray-700 text-base md:text-lg leading-relaxed mt-2">
+                    Contemporary artists like Sandra Brugger and Ionel Alexandrescu are a world away from the idealized forms of antiquity. Sandra’s fragmented bodies, built layer by layer from handmade wood pulp and pigment, are vessels of memory, fragility, and transformation. Ionel’s elongated figures distill the human body to its most essential lines.
+                </p>
+                <p class="text-gray-700 text-base md:text-lg leading-relaxed mt-2">
+                    Multidisciplinary artist Matteo Cecchinato abandons all ties to the conceived world to study shape and texture in forms that seem created not by hand but by wind, water, and time. These artists are not confined by material, permanence, nor expectation.
+                </p>
+                <p class="text-gray-700 text-base md:text-lg leading-relaxed mt-2">
+                    Discover how far the medium of sculpture has come and the expansive future possibilities it presents through the work of 10 up-and-coming sculptors in Sculpture, Today. Co-curated by Director of Curation Erin Remingto.
+                </p>
+            </div>
+
+            <!-- Toggle Button -->
+            <div class="mt-4 text-center">
+                <button @@click ="showMore = !showMore"
+                        class="text-indigo-600 hover:text-indigo-800 font-semibold transition duration-200">
+                    <span x-show="!showMore">Read More</span>
+                    <span x-show="showMore">Read Less</span>
+                </button>
+            </div>
+        </div>
+    </div>
+</section>
+ 
+
+<!-- 🔹 Sculpture Banner Section -->
+ @model List<ArtGalleryManagementSystem.Models.Artwork>
+
+ 
+ 
+
+ 
+                    
+
+ 
+
+<!-- Artwork Cards -->
+<!-- RIGHT ARTWORK GRID -->
+<div class="md:col-span-3">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        @foreach (var artwork in Model)
+        {
+            <div class="bg-white rounded-xl shadow hover:shadow-lg overflow-hidden transition">
+                <!-- Main Display Image -->
+                <div class="relative">
+                    <img id="main-img-@artwork.Id"
+                         src="@artwork.ImageUrl_1"
+                         alt="@artwork.Title"
+                         class="w-full h-60 object-cover transition duration-300" />
+
+                    <!-- Image switcher if more images -->
+                    @if (!string.IsNullOrEmpty(artwork.ImageUrl_2) || !string.IsNullOrEmpty(artwork.ImageUrl_3))
+                    {
+                        <div class="flex justify-center mt-2 pb-2 space-x-2">
+                            <!-- Thumbnail buttons -->
+                            <button onclick="document.getElementById('main-img-@artwork.Id').src='@artwork.ImageUrl_1'"
+                                    class="w-3 h-3 rounded-full bg-gray-400 hover:bg-indigo-600"></button>
+
+                            @if (!string.IsNullOrEmpty(artwork.ImageUrl_2))
+                            {
+                                <button onclick="document.getElementById('main-img-@artwork.Id').src='@artwork.ImageUrl_2'"
+                                        class="w-3 h-3 rounded-full bg-gray-400 hover:bg-indigo-600"></button>
+                            }
+
+                            @if (!string.IsNullOrEmpty(artwork.ImageUrl_3))
+                            {
+                                <button onclick="document.getElementById('main-img-@artwork.Id').src='@artwork.ImageUrl_3'"
+                                        class="w-3 h-3 rounded-full bg-gray-400 hover:bg-indigo-600"></button>
+                            }
+                        </div>
+                    }
+                </div>
+
+                <!-- Artwork Content -->
+                <div class="p-4">
+                    <h3 class="text-lg font-semibold text-gray-800">@artwork.Title</h3>
+                    <p class="text-sm text-gray-500">@artwork.ArtistName, @artwork.Category?.Name</p>
+                    <p class="text-indigo-600 font-bold mt-2">PKR @artwork.Price.ToString("N0")</p>
+                    <a asp-action="Details" asp-route-id="@artwork.Id"
+                       class="inline-block mt-3 text-sm text-indigo-600 hover:underline">View Details</a>
+                </div>
+            </div>
+        }
+    </div>
+</div>
+</section>
